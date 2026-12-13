@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "fetched_at": "2026-12-13T07:37:48Z",
-  "generated_at": "2026-12-13T07:37:48Z",
-  "total_jobs": 289,
+  "fetched_at": "2026-12-13T13:34:51Z",
+  "generated_at": "2026-12-13T13:34:51Z",
+  "total_jobs": 287,
   "filters": {
     "locations": [
       "Hong Kong",
@@ -17,17 +17,17 @@
   },
   "dedupe": {
     "strategy": "canonical_url -> company+title+location; official > aggregator > LinkedIn; then completeness",
-    "candidates": 387,
-    "kept": 289,
-    "removed_total": 98,
-    "by_url": 72,
+    "candidates": 386,
+    "kept": 287,
+    "removed_total": 99,
+    "by_url": 73,
     "by_identity": 26,
     "by_id": 0,
-    "merged_groups": 60,
+    "merged_groups": 61,
     "largest_group": 17,
     "official_source_preferred": 5,
     "completeness_preferred": 51,
-    "stable_order_preferred": 42,
+    "stable_order_preferred": 43,
     "fields_enriched": 0,
     "distinct_descriptions_collapsed": 17,
     "apify_cache_kept": 0
@@ -39,17 +39,17 @@
     "funds_empty": 0,
     "funds_error": 0,
     "funds_needs_playwright": 4,
-    "raw_jobs": 1589,
-    "dropped_location": 995,
-    "dropped_quant": 133,
+    "raw_jobs": 1588,
+    "dropped_location": 994,
+    "dropped_quant": 134,
     "dropped_level": 74,
-    "duplicates_removed": 98,
-    "dedupe_candidates": 387,
-    "total_jobs": 289,
+    "duplicates_removed": 99,
+    "dedupe_candidates": 386,
+    "total_jobs": 287,
     "apify_cache_jobs": 0,
     "apify_cache_kept": 0,
     "by_source": {
-      "eFC": 80,
+      "eFC": 78,
       "eightfold": 52,
       "greenhouse": 139,
       "lever": 2,
@@ -57,27 +57,27 @@
       "phenom": 10
     },
     "by_location": {
-      "Hong Kong": 179,
+      "Hong Kong": 177,
       "Singapore": 138
     },
     "by_employer_type": {
       "agency": 49,
-      "direct": 240
+      "direct": 238
     },
-    "elapsed_seconds": 82.33,
+    "elapsed_seconds": 82.62,
     "dedupe": {
       "strategy": "canonical_url -> company+title+location; official > aggregator > LinkedIn; then completeness",
-      "candidates": 387,
-      "kept": 289,
-      "removed_total": 98,
-      "by_url": 72,
+      "candidates": 386,
+      "kept": 287,
+      "removed_total": 99,
+      "by_url": 73,
       "by_identity": 26,
       "by_id": 0,
-      "merged_groups": 60,
+      "merged_groups": 61,
       "largest_group": 17,
       "official_source_preferred": 5,
       "completeness_preferred": 51,
-      "stable_order_preferred": 42,
+      "stable_order_preferred": 43,
       "fields_enriched": 0,
       "distinct_descriptions_collapsed": 17,
       "apify_cache_kept": 0
@@ -102,9 +102,9 @@
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-07",
+      "posted_at": "2026-12-13",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 7,
       "matched_keywords": [
         "quant",
@@ -141,7 +141,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 6,
       "matched_keywords": [
         "quantitative",
@@ -176,7 +176,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-11",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -210,9 +210,9 @@
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-07",
+      "posted_at": "2026-12-13",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -248,7 +248,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-09",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 4,
       "matched_keywords": [
         "quant",
@@ -284,7 +284,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-02",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -320,7 +320,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -353,7 +353,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-05",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 4,
       "matched_keywords": [
         "quant",
@@ -387,7 +387,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2025-03-26T00:00:00Z",
       "updated_at": "2025-03-26T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -422,7 +422,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -458,7 +458,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-07-11T08:07:31-04:00",
       "updated_at": "2026-10-28T07:52:14-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 4,
       "matched_keywords": [
         "quant",
@@ -491,7 +491,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-11-30",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -525,7 +525,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-11",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 4,
       "matched_keywords": [
         "quant",
@@ -558,7 +558,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-09-30",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 4,
       "matched_keywords": [
         "quant",
@@ -589,7 +589,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-09",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 4,
       "matched_keywords": [
         "quant",
@@ -621,7 +621,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-09",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -652,7 +652,7 @@
       "ats_slug": "ambergroup",
       "posted_at": "2023-02-10T11:52:57Z",
       "updated_at": "2023-02-10T11:52:57Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -680,7 +680,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -715,7 +715,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-11-24",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -747,7 +747,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -759,39 +759,6 @@
         "c++",
         "low latency",
         "options"
-      ]
-    },
-    {
-      "id": "eFC:efc:mxgALFkrOLJPYU6h",
-      "title": "Associate, Quant Developer, Equity Derivatives",
-      "company": "CITIC Securities International Company Limited",
-      "employer_type": "direct",
-      "location": "Hong Kong",
-      "locations": [
-        "Hong Kong"
-      ],
-      "city_key": "hong_kong",
-      "department": "Permanent",
-      "description": "Position Description We are a leading and fast-growing Chinese investment bank seeking an experienced Quant Developer to join our Equity Derivatives desk. You will work closely with traders, structurers, and quantitative teams to develop and support high-performance systems for trading, execution, pricing, and risk management. Responsibilities Design, develop, and maintain front-office applications and services supporting the Equity Derivatives business. Build high-performance systems for trading, execution, market-data processing, pricing analytics, hedging, and risk management. Partner closely with traders, structurers, quantitative analysts, and technology teams to understand business requirements and deliver production-ready solutions. Develop scalable Python- and TypeScript-based applications, including backend services, APIs, workflow tools, and user-facing interfaces. Integrate applications with trading platforms, market-data services, risk systems, and external/internal connectivity. Work with middleware and messaging technologies, including FIX, Redis, WebSocket, message queues, and databases. Improve the performance, reliability, observability, and resilience of existing trading and risk-management systems. Implement robust software engineering practices, including automated testing, code review, CI/CD, version control, release management, and production monitoring. Investigate and resolve production incidents, trading-support issues, data-quality problems, and system-performance bottlenecks. Contribute to technical architecture, development standards, and the long-term evolution of the desk technology platform. Requirements Master’s degree or above in Computer Science, Mathematics, Physics, Engineering, Statistics, Financial Engineering, or a related quantitative field. 4+ years of experience developing trading, execution, or risk-management systems. Strong Python and TypeScript development skills; experience with Java, C++, or C# is a plus. Experience building high-performance, real-time, or distributed systems. Solid software engineering fundamentals: design, testing, CI/CD, Git, Linux, debugging, and performance optimization. Familiarity with FIX, Redis, WebSocket, message queues, and databases. Strong problem-solving and communication skills. What We Offer This is a front desk position. A fast and clear career progression path. Direct partnership with front-office stakeholders. Opportunity to work on impactful Equity Derivatives trading and risk systems in a leading investment bank.",
-      "url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Associate_Quant_Developer_Equity_Derivatives.id24942106",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Associate_Quant_Developer_Equity_Derivatives.id24942106",
-      "career_url": "https://www.efinancialcareers.com",
-      "source": "eFC",
-      "ats_slug": "efc",
-      "posted_at": "2026-12-09",
-      "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
-      "quant_score": 3,
-      "matched_keywords": [
-        "quant",
-        "derivatives",
-        "developer"
-      ],
-      "tags": [
-        "python",
-        "c++",
-        "java",
-        "linux"
       ]
     },
     {
@@ -813,7 +780,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-09",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -847,7 +814,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-08",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -879,7 +846,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-02",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -912,7 +879,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2025-07-17T21:58:55-04:00",
       "updated_at": "2026-10-07T22:53:37-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "trading",
@@ -943,7 +910,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-10-17",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -978,7 +945,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-09",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1010,7 +977,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-11",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1043,7 +1010,7 @@
       "ats_slug": "imc",
       "posted_at": "2026-02-20T00:48:10-05:00",
       "updated_at": "2026-11-30T08:23:40-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1077,7 +1044,7 @@
       "ats_slug": "imc",
       "posted_at": "2026-02-20T22:56:40-05:00",
       "updated_at": "2026-11-30T08:23:40-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1110,7 +1077,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2023-06-13T16:46:07-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "research",
@@ -1143,7 +1110,7 @@
       "ats_slug": "jumptrading",
       "posted_at": "2026-08-24T01:57:26-04:00",
       "updated_at": "2026-11-20T07:53:44-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1175,7 +1142,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-20T00:00:00Z",
       "updated_at": "2026-10-20T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1206,7 +1173,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-07-24T00:00:00Z",
       "updated_at": "2026-07-24T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1240,7 +1207,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-22T00:00:00Z",
       "updated_at": "2026-10-22T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1272,7 +1239,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-08-14T00:00:00Z",
       "updated_at": "2026-08-14T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1305,7 +1272,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1336,7 +1303,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1367,7 +1334,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1398,7 +1365,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-07-10T00:00:00Z",
       "updated_at": "2026-07-10T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1429,7 +1396,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-04-29T00:00:00Z",
       "updated_at": "2026-04-29T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "trading",
@@ -1463,7 +1430,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-22T00:00:00Z",
       "updated_at": "2026-10-22T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "systematic",
@@ -1495,7 +1462,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "trading",
@@ -1527,7 +1494,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1560,7 +1527,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1591,7 +1558,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-08",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1622,7 +1589,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1655,7 +1622,7 @@
       "ats_slug": "point72",
       "posted_at": "2025-06-04T12:20:58-04:00",
       "updated_at": "2026-11-09T22:51:55-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1688,7 +1655,7 @@
       "ats_slug": "polymer-capital",
       "posted_at": "2026-07-08",
       "updated_at": "2026-07-08",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "trading",
@@ -1716,7 +1683,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-09",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1746,7 +1713,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1778,7 +1745,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2021-07-06T12:41:19-04:00",
       "updated_at": "2026-12-01T05:46:51-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1809,7 +1776,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2019-10-23T15:06:31-04:00",
       "updated_at": "2026-10-28T07:39:47-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1842,7 +1809,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-10-28T11:10:11-04:00",
       "updated_at": "2026-10-28T11:10:11-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1875,7 +1842,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-11-26T03:41:02-05:00",
       "updated_at": "2026-11-26T03:41:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1906,7 +1873,7 @@
       "ats_slug": "sig",
       "posted_at": "2026-10-27",
       "updated_at": "2026-12-01",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "trading",
@@ -1938,7 +1905,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-10-03",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1969,7 +1936,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-11",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1980,36 +1947,6 @@
         "python",
         "c++",
         "rust"
-      ]
-    },
-    {
-      "id": "eFC:efc:FvpoaV9nYFpXk3t8",
-      "title": "Portfolio Manager, Derivatives (AIA Investment Management)",
-      "company": "AIA Singapore Private Limited",
-      "employer_type": "direct",
-      "location": "Singapore",
-      "locations": [
-        "Singapore"
-      ],
-      "city_key": "singapore",
-      "department": "Permanent",
-      "description": "FIND YOUR 'BETTER' AT AIA We don't simply believe in being 'The Best'. We believe in better - because there's no limit to how far 'better' can take us. We believe in empowering every one of our people to find their 'better' - in the work they do, the career they build, the life they live and the difference they make. So that together we can support even more people - including our own - to live Healthier, Longer, Better Lives. If you believe in better, we'd love to hear from you. About the Role Join us as Portfolio Manager, Derivatives at AIA Investment Management! Background: Over the past 5 years, AIA Group has deployed one of the largest and most complex Derivatives Program in Asia Pacific, supported by best-in-class operating model and professional expertise. In a complex environment of regulatory evolutions, rapidly changing markets regimes and regular innovation in insurance products, the usage of Derivatives is expected to continue to increase significantly across AIA Group, both in size and in sophistication in the coming years. Department: The Derivatives Centre of Excellence is the established centralized Group function, embedded within the Group's Asset Management Company AIA Investment Management Pte Ltd in Singapore. Its mission is to enhance the risk and capital adjusted returns for AIA's shareholders and policyholders through efficient and risk-managed usage of Derivatives solutions, under significant constraints. This mission is fulfilled through the modelling and the structuring of derivatives-based solutions, and the dynamic management of Derivatives portfolios. Position: The incumbent will be responsible for: \\t• Designing, modelling, structuring and advising on derivatives-based strategies and solutions for Group functions and AIA BUs, mostly for complex LDI-ALM and Efficient Portfolio Management purposes. \\t• Designing and managing new generations of index-linked and protected investment products, contributing significantly to idea generation, differentiation, and a reduction of the time-to-market of those products. \\t• Managing cross-asset derivatives portfolios outsourced by AIA Insurance Business Units to AIA IM, blending a proper perspective on financial and derivatives markets and an effective and disciplined risk management approach, \\t• Managing proactively Collateral requirements (anticipating the needs, managing collateral pools, executing collateral transformation trades), \\t• Developing required front-office derivatives analytics and quantitative tools. Responsibilities Derivatives Solutions: Design and optimize AIA's derivatives strategies, leveraging on a deep understanding of relative economic value, liquidity, and geographical nuances between different derivatives instruments. Help stakeholders to define, model and quantify the objectives of such derivative strategies and suggest and similarly quantify alternatives for decision makers on such trades. Index-Linked Products Solutions & Management Analyze, design and propose innovative index-linked investment products to AIA Business Units. The process requires a systematic quantitative and qualitative analysis of systematic strategies, and the structuring of options-based payoffs. Operationalize and manage associated portfolios. Derivatives & Collateral Portfolio Management: Manage directly or assist the lead portfolio manager on linear and non-linear derivatives portfolios, across asset classes, in line with portfolio mandates benchmarks and key risk metrics, following a rigorous investment process based on a deep understanding of macro and markets environments, and a disciplined risk management approach. In particular, the position-holder will manage efficiently cash and collateral resources ancillary to derivatives portfolios: assess adequacy of collateral pools with internal and external requirements, optimize collateral portfolios and perform collateral transformation to ensure compliance and economic efficiency of the activity. Derivatives Analytics Infrastructure: Support the development of the Derivatives and collateral infrastructure, in particular derivatives analytics, portfolio management tools and systematic investment strategies analytics, Support the rollout and setup of new Enterprise-wide Investment and Derivatives Management systems. Requirements Minimum of 10 years' experience of structuring or managing linear and non-linear Derivatives based solutions and portfolios (cross-asset preferred), preferably on the sell side. Excellent expertise in all technical aspects of derivatives (markets knowledge, modelling and pricing), including complex structures and XVA, ideally combined with an experience in developing Derivatives analytics with Numerix and Python. Knowledge in investment-linked insurance products, systematic strategies, ALM and LDI strategies, insurance related regulations (ICS and IFRS) preferred. Actuarial sciences knowledge a plus but non-essential. Understanding of collateral management and optimization, impact on derivatives pricing, funding markets (repo, securities lending) Excellent interpersonal skills and unquestionable team player; intellectually curious, details oriented, analytical thinker, proactive and delivery focused. Proven capability to navigate large and complex organizations. Financial Engineering background preferred. CFMAS module 3 preferred but nonessential. Believe in better with AIA. If you work at AIA, you play an important part in this movement. Which is why we give you every opportunity to learn, grow and shape your career - your way! #LI-JY1 Build a career with us as we help our customers and the community live Healthier, Longer, Better Lives. You must provide all requested information, including Personal Data, to be considered for this career opportunity. Failure to provide such information may influence the processing and outcome of your application. You are responsible for ensuring that the information you submit is accurate and up-to-date.",
-      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Portfolio_Manager_Derivatives_AIA_Investment_Management.id24696533",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Portfolio_Manager_Derivatives_AIA_Investment_Management.id24696533",
-      "career_url": "https://www.efinancialcareers.com",
-      "source": "eFC",
-      "ats_slug": "efc",
-      "posted_at": "2026-12-11",
-      "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
-      "quant_score": 2,
-      "matched_keywords": [
-        "portfolio manager",
-        "derivatives"
-      ],
-      "tags": [
-        "python",
-        "options"
       ]
     },
     {
@@ -2031,7 +1968,7 @@
       "ats_slug": "ambergroup",
       "posted_at": "2022-04-07T07:32:46Z",
       "updated_at": "2022-04-07T07:32:46Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "trading",
@@ -2058,7 +1995,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2091,7 +2028,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2125,7 +2062,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2159,7 +2096,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-11",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -2188,7 +2125,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-11",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -2215,7 +2152,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2244,9 +2181,9 @@
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-07",
+      "posted_at": "2026-12-13",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2277,7 +2214,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-07-18",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2311,7 +2248,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-11-05",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2342,7 +2279,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-05-30",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2374,7 +2311,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -2403,7 +2340,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "trading",
@@ -2436,7 +2373,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "research",
@@ -2465,7 +2402,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-09-28T23:58:05-04:00",
       "updated_at": "2026-10-20T00:12:04-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -2498,7 +2435,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-04-27T14:16:36-04:00",
       "updated_at": "2026-08-05T11:14:34-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "trader",
@@ -2528,7 +2465,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-07-30T11:08:54-04:00",
       "updated_at": "2026-08-05T11:14:34-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2562,7 +2499,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-09-15T23:40:28-04:00",
       "updated_at": "2026-10-20T00:13:31-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2596,7 +2533,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-02",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -2626,7 +2563,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-02",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -2656,7 +2593,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-02",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -2686,7 +2623,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2026-03-11T22:23:52-04:00",
       "updated_at": "2026-10-13T04:26:15-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "trader",
@@ -2718,7 +2655,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2026-09-21T23:23:04-04:00",
       "updated_at": "2026-09-21T23:23:04-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2749,7 +2686,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2022-03-04T00:31:35-05:00",
       "updated_at": "2026-09-18T04:15:09-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2778,7 +2715,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2026-08-25T07:54:56-04:00",
       "updated_at": "2026-09-21T03:23:23-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2810,7 +2747,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2025-11-30T21:30:37-05:00",
       "updated_at": "2026-11-08T21:08:54-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "research",
@@ -2842,7 +2779,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2025-06-26T00:56:39-04:00",
       "updated_at": "2026-11-06T00:27:40-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -2873,7 +2810,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2026-09-17T22:57:48-04:00",
       "updated_at": "2026-11-06T00:28:17-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -2902,7 +2839,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-09",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2932,9 +2869,9 @@
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-07",
+      "posted_at": "2026-12-13",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2965,7 +2902,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-10-17",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2996,7 +2933,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-10-29",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3025,7 +2962,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-10-17",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3055,7 +2992,7 @@
       "ats_slug": "gravitonresearchcapital",
       "posted_at": "2025-09-08T06:04:56-04:00",
       "updated_at": "2026-11-19T01:13:19-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "trader",
@@ -3084,7 +3021,7 @@
       "ats_slug": "gravitonresearchcapital",
       "posted_at": "2026-12-02T01:42:37-05:00",
       "updated_at": "2026-12-02T01:42:37-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3115,7 +3052,7 @@
       "ats_slug": "gravitonresearchcapital",
       "posted_at": "2023-10-03T04:18:55-04:00",
       "updated_at": "2026-11-19T01:13:19-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3147,7 +3084,7 @@
       "ats_slug": "gravitonresearchcapital",
       "posted_at": "2026-10-19T05:23:17-04:00",
       "updated_at": "2026-11-19T01:13:19-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3178,7 +3115,7 @@
       "ats_slug": "gravitonresearchcapital",
       "posted_at": "2020-02-13T02:51:15-05:00",
       "updated_at": "2026-11-19T01:13:19-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3208,7 +3145,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-10",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -3238,7 +3175,7 @@
       "ats_slug": "imc",
       "posted_at": "2026-06-26T02:38:52-04:00",
       "updated_at": "2026-11-30T08:23:40-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "machine learning",
@@ -3271,7 +3208,7 @@
       "ats_slug": "imc",
       "posted_at": "2026-02-18T21:04:06-05:00",
       "updated_at": "2026-12-03T20:56:25-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3304,7 +3241,7 @@
       "ats_slug": "imc",
       "posted_at": "2026-01-14T21:30:39-05:00",
       "updated_at": "2026-11-30T08:23:40-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3338,7 +3275,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-10",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "trader",
@@ -3368,7 +3305,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2024-10-03T20:16:05-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -3398,7 +3335,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2024-05-20T17:22:15-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "machine learning",
@@ -3429,7 +3366,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-06-04T12:40:37-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "researcher",
@@ -3461,7 +3398,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-03-29T22:04:50-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -3488,7 +3425,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-09-09T06:45:09-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3520,7 +3457,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-09-09T06:44:12-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3549,7 +3486,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2024-01-25T22:13:18-05:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -3578,7 +3515,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2024-03-17T22:42:29-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -3607,7 +3544,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-08-31T23:23:22-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -3637,7 +3574,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-08-31T23:25:34-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -3667,7 +3604,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2022-08-11T23:38:05-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "trading",
@@ -3694,7 +3631,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "optimization",
@@ -3726,7 +3663,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-13T00:00:00Z",
       "updated_at": "2026-10-13T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -3761,7 +3698,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-07-21T00:00:00Z",
       "updated_at": "2026-07-24T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3795,7 +3732,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-06T00:00:00Z",
       "updated_at": "2026-11-06T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -3827,7 +3764,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-08-03T00:00:00Z",
       "updated_at": "2026-08-03T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -3857,7 +3794,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-03T00:00:00Z",
       "updated_at": "2026-11-03T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -3888,7 +3825,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-01-21T00:00:00Z",
       "updated_at": "2026-01-21T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3921,7 +3858,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-09-30T00:00:00Z",
       "updated_at": "2026-09-30T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -3953,7 +3890,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-11T00:00:00Z",
       "updated_at": "2026-11-11T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3986,7 +3923,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-01T00:00:00Z",
       "updated_at": "2026-10-01T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4019,7 +3956,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4049,7 +3986,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2025-05-18T00:00:00Z",
       "updated_at": "2025-05-18T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4081,7 +4018,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-02-05T00:00:00Z",
       "updated_at": "2026-02-05T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4112,7 +4049,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4142,7 +4079,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-04-23T00:00:00Z",
       "updated_at": "2026-04-23T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4172,7 +4109,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-13T00:00:00Z",
       "updated_at": "2026-11-13T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "developer",
@@ -4201,7 +4138,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "developer",
@@ -4235,7 +4172,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-09-25T00:00:00Z",
       "updated_at": "2026-09-25T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -4266,7 +4203,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-08-24T00:00:00Z",
       "updated_at": "2026-08-24T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "systematic",
@@ -4300,7 +4237,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-19T00:00:00Z",
       "updated_at": "2026-11-19T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "systematic",
@@ -4313,36 +4250,6 @@
         "sql",
         "linux",
         "futures"
-      ]
-    },
-    {
-      "id": "eFC:efc:9SC9mLahZJML2bV5",
-      "title": "FX Option Quantitative Strategist, Associate / Vice President",
-      "company": "Morgan Stanley",
-      "employer_type": "direct",
-      "location": "Hong Kong",
-      "locations": [
-        "Hong Kong"
-      ],
-      "city_key": "hong_kong",
-      "department": "Permanent",
-      "description": "We're seeking someone to join our team as an FX Option Quantitative Strategist, Associate / Vice President. In the Fixed Income division, we work in fast-paced and constantly changing global markets to assess and manage risk, trade securities, manage relationships with clients, and structure and execute innovative transactions. This is an Associate / Vice President. position within our Quantitative Strategists Job Family which maintains, implements, develops and documents models for the business units and Treasury. Since 1935, Morgan Stanley is known as a global leader in financial services, always evolving and innovating to better serve our clients and our communities in more than 40 countries around the world. What you'll do in the role: The FX Option business in Hong Kong is looking for a quantitative strategist at the Associate or VP level. The strategist will work globally with other FX Option strategists, the trading desk, sales, structuring, and IT. Developing new pricing models and maintaining and improving existing models. Supporting traders with deal pricing, risk management and scenario, model, and PNL investigation. Developing tools for pricing and risk-management and for data, hedging, trade, risk, and scenario analysis. Working with IT on delivery and testing of models and tools in trading desk applications. Working with controllers and the model risk groups on model documentation and approval. What you'll bring to the role: Excellent analytical and problem-solving skills. MSc or PhD in mathematics, physics, or a similar quantitative subject. FX Option product, market, and pricing model knowledge. Strong coding and developer skills (preferably with Scala and/or C++) Good communication skills for interactions with the trading desk, sales, structuring, and IT on technical and other issues. What you can expect from Morgan Stanley: At Morgan Stanley, we raise, manage and allocate capital for our clients - helping them reach their goals. We do it in a way that's differentiated - and we've done that for 90 years. Our values - putting clients first, doing the right thing, leading with exceptional ideas, committing to diversity and inclusion, and giving back - aren't just beliefs, they guide the decisions we make every day to do what's best for our clients, communities and more than 80,000 employees in 1,200 offices across 42 countries. At Morgan Stanley, you'll find an opportunity to work alongside the best and the brightest, in an environment where you are supported and empowered. Our teams are relentless collaborators and creative thinkers, fueled by their diverse backgrounds and experiences. We are proud to support our employees and their families at every point along their work-life journey, offering some of the most attractive and comprehensive employee benefits and perks in the industry. There's also ample opportunity to move about the business for those who show passion and grit in their work. To learn more about our offices across the globe, please copy and paste https://www.morganstanley.com/about-us/global-offices into your browser. WHAT YOU CAN EXPECT FROM MORGAN STANLEY: At Morgan Stanley, we raise, manage and allocate capital for our clients - helping them reach their goals. We do it in a way that's differentiated - and we've done that for 90 years. Our values - putting clients first, doing the right thing, leading with exceptional ideas, committing to diversity and inclusion, and giving back - aren't just beliefs, they guide the decisions we make every day to do what's best for our clients, communities and more than 80,000 employees in 1,200 offices across 42 countries. At Morgan Stanley, you'll find an opportunity to work alongside the best and the brightest, in an environment where you are supported and empowered. Our teams are relentless collaborators and creative thinkers, fueled by their diverse backgrounds and experiences. We are proud to support our employees and their families at every point along their work-life journey, offering some of the most attractive and comprehensive employee benefits and perks in the industry. There's also ample opportunity to move about the business for those who show passion and grit in their work. To learn more about our offices across the globe, please copy and paste https://www.morganstanley.com/about-us/global-offices into your browser. Morgan Stanley is an equal opportunity employer committed to building and maintaining a workforce that is diverse in experience and background. Our recruiting efforts reflect our strong commitment to a culture of inclusion, where individuals are hired, developed, and advanced based on their skills and talents. Our workforce reflects a broad cross-section of the global communities in which we operate, bringing a variety of backgrounds, talents, perspectives, and experiences. For more information, please visit: https://www.morganstanley.com/people-opportunities/eeo .",
-      "url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-FX_Option_Quantitative_Strategist_Associate__Vice_President.id24768498",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-FX_Option_Quantitative_Strategist_Associate__Vice_President.id24768498",
-      "career_url": "https://www.efinancialcareers.com",
-      "source": "eFC",
-      "ats_slug": "efc",
-      "posted_at": "2026-12-09",
-      "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
-      "quant_score": 2,
-      "matched_keywords": [
-        "quantitative",
-        "strategist"
-      ],
-      "tags": [
-        "c++",
-        "fx"
       ]
     },
     {
@@ -4364,7 +4271,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4395,7 +4302,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4426,7 +4333,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-10",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "trading",
@@ -4455,7 +4362,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "trading",
@@ -4484,7 +4391,7 @@
       "ats_slug": "point72",
       "posted_at": "2024-08-15T17:04:16-04:00",
       "updated_at": "2026-11-09T22:51:55-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4517,7 +4424,7 @@
       "ats_slug": "point72",
       "posted_at": "2024-08-15T17:08:20-04:00",
       "updated_at": "2026-11-09T22:51:55-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4551,7 +4458,7 @@
       "ats_slug": "point72",
       "posted_at": "2026-10-06T11:31:03-04:00",
       "updated_at": "2026-11-09T22:51:55-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4583,7 +4490,7 @@
       "ats_slug": "polymer-capital",
       "posted_at": "2026-11-26",
       "updated_at": "2026-11-26",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -4610,7 +4517,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4642,7 +4549,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-11",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -4676,7 +4583,7 @@
       "ats_slug": "schonfeld",
       "posted_at": "2026-10-21T08:57:01-04:00",
       "updated_at": "2026-12-07T08:56:39-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -4707,7 +4614,7 @@
       "ats_slug": "schonfeld",
       "posted_at": "2025-04-03T11:35:23-04:00",
       "updated_at": "2026-12-07T08:56:39-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4741,7 +4648,7 @@
       "ats_slug": "schonfeld",
       "posted_at": "2026-02-17T18:24:50-05:00",
       "updated_at": "2026-12-07T08:56:39-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4775,7 +4682,7 @@
       "ats_slug": "schonfeld",
       "posted_at": "2026-01-06T14:07:00-05:00",
       "updated_at": "2026-12-07T08:56:39-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4805,7 +4712,7 @@
       "ats_slug": "schonfeld",
       "posted_at": "2026-12-04T03:28:35-05:00",
       "updated_at": "2026-12-07T08:56:39-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -4834,7 +4741,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-09",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -4865,7 +4772,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-09",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4897,7 +4804,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-13",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -4928,7 +4835,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-08",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -4959,7 +4866,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-06-14T07:48:32-04:00",
       "updated_at": "2026-11-30T11:48:08-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -4994,7 +4901,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2019-04-03T14:34:19-04:00",
       "updated_at": "2026-10-28T07:52:14-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5025,7 +4932,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-06-21T03:20:55-04:00",
       "updated_at": "2026-10-28T10:56:58-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "kdb",
@@ -5058,7 +4965,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-06-14T07:39:21-04:00",
       "updated_at": "2026-10-28T10:56:58-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "developer",
@@ -5093,7 +5000,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-10-28T11:11:58-04:00",
       "updated_at": "2026-10-28T11:11:58-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5127,7 +5034,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-10-28T11:10:43-04:00",
       "updated_at": "2026-10-28T11:10:43-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5160,7 +5067,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-10-28T11:10:32-04:00",
       "updated_at": "2026-10-28T11:10:32-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5192,7 +5099,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2019-05-28T11:12:02-04:00",
       "updated_at": "2026-10-28T11:09:04-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5223,7 +5130,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2023-12-15T11:38:37-05:00",
       "updated_at": "2026-10-28T11:40:10-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "developer",
@@ -5254,7 +5161,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-05-28T11:32:51-04:00",
       "updated_at": "2026-10-28T11:39:59-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "developer",
@@ -5286,7 +5193,7 @@
       "ats_slug": "sig",
       "posted_at": "2026-10-20",
       "updated_at": "2026-12-01",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "pricing",
@@ -5318,7 +5225,7 @@
       "ats_slug": "sig",
       "posted_at": "2026-09-15",
       "updated_at": "2026-12-01",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "trading",
@@ -5349,7 +5256,7 @@
       "ats_slug": "towerresearchcapital",
       "posted_at": "2026-03-12T22:01:57-04:00",
       "updated_at": "2026-09-29T23:31:53-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "machine learning",
@@ -5383,7 +5290,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-11-30",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "low-latency",
@@ -5415,7 +5322,7 @@
       "ats_slug": "virtu",
       "posted_at": "2026-09-18T02:53:10-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "trading",
@@ -5447,7 +5354,7 @@
       "ats_slug": "virtu",
       "posted_at": "2022-02-01T06:06:33-05:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -5479,7 +5386,7 @@
       "ats_slug": "virtu",
       "posted_at": "2019-03-11T16:01:36-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -5511,7 +5418,7 @@
       "ats_slug": "virtu",
       "posted_at": "2024-01-16T22:52:57-05:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "trading",
@@ -5540,7 +5447,7 @@
       "ats_slug": "winton",
       "posted_at": "2026-11-30T06:49:22-05:00",
       "updated_at": "2026-11-30T06:49:22-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -5571,7 +5478,7 @@
       "ats_slug": "worldquant",
       "posted_at": "2023-07-17T10:37:41-04:00",
       "updated_at": "2026-05-04T13:20:10-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -5605,7 +5512,7 @@
       "ats_slug": "worldquant",
       "posted_at": "2026-09-10T22:12:01-04:00",
       "updated_at": "2026-09-10T22:12:01-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "trader",
@@ -5638,7 +5545,7 @@
       "ats_slug": "worldquant",
       "posted_at": "2025-01-17T10:41:39-05:00",
       "updated_at": "2026-08-12T21:37:21-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -5670,7 +5577,7 @@
       "ats_slug": "worldquant",
       "posted_at": "2026-07-02T21:41:20-04:00",
       "updated_at": "2026-09-15T03:43:40-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -5701,7 +5608,7 @@
       "ats_slug": "xtxmarketstechnologies",
       "posted_at": "2026-08-19T06:20:58-04:00",
       "updated_at": "2026-10-13T07:04:37-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -5735,7 +5642,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-10",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -5744,6 +5651,32 @@
         "python",
         "machine learning"
       ]
+    },
+    {
+      "id": "eFC:efc:cMgNT7DbOLbhIBOT",
+      "title": "Product Management (Pricing), Analyst/Specialist",
+      "company": "AIA Singapore Private Limited",
+      "employer_type": "direct",
+      "location": "Singapore",
+      "locations": [
+        "Singapore"
+      ],
+      "city_key": "singapore",
+      "department": "Permanent",
+      "description": "At AIA we've started an exciting movement to create a healthier, more sustainable future for everyone. It's about finding new ways to not only better people's lives, but to better the communities and environments we live in. We need great Actuaries who want to be part of something bigger than finance alone. Because the better we can nurture our financial wellbeing as an organisation, the better we can support and make a difference for our customers when they need us most. By ensuring our products are well designed and priced, analysing business performance and ensuring proper management of insurance policies in-force, you're not just safeguarding AIA's financial wellbeing. You're securing a better future for the people and communities we serve - today, tomorrow and for generations to come. If that interests you, read on. About the Role This role offers broad exposure across the full product lifecycle and the opportunity to influence how participating life insurance solutions are designed, priced, governed and delivered. The incumbent's main responsibility is Actuarial pricing in support of the development for new and innovative participating products or campaigns, including the development of assumptions and pricing models, preparation of regulatory product filings, internal presentations, and support in product implementation. Actuarial pricing of new and existing p articipating products , including preparation of reports and presentations for senior management Assess and evaluate key financial metrics , and propose ways to improve them while balancing the need for product competitiveness Engage a range of internal stakeholders on pricing and implementation matters Review of product-related documents and provide policy servicing support Provide technical and implementation support for system development, including UAT, Day 1 and post-launch enhancements Job requirements B achelor 's degree in A ctuarial S cience or equivalent quantitative discipline Min 3 year s of actuarial experience in life insurance with hands-on exposure to product prici ng and product development related work Demonstrated progress toward a recognised actuarial qualificatio n Strong actuarial modelling, analytical and problem-solving skills, with disciplined attention to accuracy, controls and documentation Ability to turn complex analysis into concise recommendations and c ommunicate effectively with senior stakeholders and cross-functional teams. Ability to manage multiple priorities and deliver high-quality work within agreed timelines Advanced proficiency in Microsoft Excel and strong proficiency in PowerPoint and Word Knowledge of Prophet or similar actuarial software is a strong advantage Build a career with us as we help our customers and the community live Healthier, Longer, Better Lives. You must provide all requested information, including Personal Data, to be considered for this career opportunity. Failure to provide such information may influence the processing and outcome of your application. You are responsible for ensuring that the information you submit is accurate and up-to-date.",
+      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Product_Management_Pricing_AnalystSpecialist.id24784835",
+      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Product_Management_Pricing_AnalystSpecialist.id24784835",
+      "career_url": "https://www.efinancialcareers.com",
+      "source": "eFC",
+      "ats_slug": "efc",
+      "posted_at": "2026-12-13",
+      "updated_at": "",
+      "fetched_at": "2026-12-13T13:34:51Z",
+      "quant_score": 1,
+      "matched_keywords": [
+        "pricing"
+      ],
+      "tags": []
     },
     {
       "id": "greenhouse:akunacapital:8384832",
@@ -5764,7 +5697,7 @@
       "ats_slug": "akunacapital",
       "posted_at": "2026-11-12T23:35:26-05:00",
       "updated_at": "2026-11-19T12:33:58-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -5793,7 +5726,7 @@
       "ats_slug": "akunacapital",
       "posted_at": "2025-02-14T01:17:57-05:00",
       "updated_at": "2026-12-09T17:55:14-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -5825,7 +5758,7 @@
       "ats_slug": "akunacapital",
       "posted_at": "2026-09-01T21:05:47-04:00",
       "updated_at": "2026-12-07T20:05:07-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -5856,7 +5789,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-03",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -5882,7 +5815,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -5908,7 +5841,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -5934,7 +5867,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-11-24",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -5965,7 +5898,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-10",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "research"
@@ -5991,7 +5924,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-05-13T10:34:36-04:00",
       "updated_at": "2026-10-20T00:16:50-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "research"
@@ -6023,7 +5956,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-06-24T10:52:29-04:00",
       "updated_at": "2026-08-07T10:53:31-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -6053,7 +5986,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2023-04-19T12:38:01-04:00",
       "updated_at": "2026-08-05T11:14:34-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -6084,7 +6017,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-09-17T10:20:30-04:00",
       "updated_at": "2026-10-20T00:17:27-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -6113,7 +6046,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-08-13T10:58:59-04:00",
       "updated_at": "2026-08-13T10:58:59-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -6142,7 +6075,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-05-07T15:31:01-04:00",
       "updated_at": "2026-10-20T00:13:57-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -6175,7 +6108,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2026-04-28T11:18:33-04:00",
       "updated_at": "2026-10-13T10:20:29-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -6205,7 +6138,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2026-07-27T05:42:39-04:00",
       "updated_at": "2026-11-25T02:20:24-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6233,7 +6166,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-08",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -6261,7 +6194,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-09",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -6289,7 +6222,7 @@
       "ats_slug": "imc",
       "posted_at": "2026-02-18T21:44:36-05:00",
       "updated_at": "2026-11-30T08:23:40-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "researcher"
@@ -6321,7 +6254,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2023-04-07T04:28:17-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6350,7 +6283,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2022-08-02T04:20:47-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6379,7 +6312,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-12-04T01:13:44-05:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "strategist"
@@ -6407,7 +6340,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2025-09-11T23:56:59-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6433,7 +6366,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2025-09-11T23:57:49-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6459,7 +6392,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2025-06-18T00:18:07-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6488,7 +6421,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-05-19T06:09:40-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -6514,7 +6447,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2021-11-16T23:09:54-05:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6542,7 +6475,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-07-22T06:32:31-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6570,7 +6503,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-10-18T22:10:09-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6598,7 +6531,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-10-06T23:58:26-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "derivatives"
@@ -6626,7 +6559,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2022-01-10T02:56:14-05:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6652,7 +6585,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2022-01-10T02:56:37-05:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6678,7 +6611,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2025-06-23T05:19:52-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6706,7 +6639,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-11",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "research"
@@ -6734,7 +6667,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-08-13T00:00:00Z",
       "updated_at": "2026-08-13T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "data scientist"
@@ -6766,7 +6699,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-08-20T00:00:00Z",
       "updated_at": "2026-08-20T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6794,7 +6727,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-12-03T00:00:00Z",
       "updated_at": "2026-12-03T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineering"
@@ -6821,7 +6754,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2025-05-21T00:00:00Z",
       "updated_at": "2025-05-21T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -6849,7 +6782,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-01T00:00:00Z",
       "updated_at": "2026-10-01T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "data scientist"
@@ -6882,7 +6815,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-03T00:00:00Z",
       "updated_at": "2026-11-03T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6908,7 +6841,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-12-02T00:00:00Z",
       "updated_at": "2026-12-02T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6934,7 +6867,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-05-28T00:00:00Z",
       "updated_at": "2026-05-28T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "research"
@@ -6959,8 +6892,8 @@
       "source": "eightfold",
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-01T00:00:00Z",
-      "updated_at": "2026-12-13T07:30:36Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "updated_at": "2026-10-01T00:00:00Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -6991,7 +6924,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-09T00:00:00Z",
       "updated_at": "2026-10-09T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -7024,7 +6957,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-08-04T00:00:00Z",
       "updated_at": "2026-08-04T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -7052,7 +6985,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2021-10-07T00:00:00Z",
       "updated_at": "2021-10-07T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -7078,7 +7011,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-20T00:00:00Z",
       "updated_at": "2026-10-20T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7107,7 +7040,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-05-20T00:00:00Z",
       "updated_at": "2026-05-20T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -7138,7 +7071,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-23T00:00:00Z",
       "updated_at": "2026-11-23T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7166,7 +7099,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-07-21T00:00:00Z",
       "updated_at": "2026-07-21T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7198,7 +7131,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-27T00:00:00Z",
       "updated_at": "2026-11-27T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7230,7 +7163,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-07T00:00:00Z",
       "updated_at": "2026-10-07T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "systematic"
@@ -7261,7 +7194,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-25T00:00:00Z",
       "updated_at": "2026-11-25T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -7292,7 +7225,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-23T00:00:00Z",
       "updated_at": "2026-11-23T00:00:00Z",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7321,7 +7254,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-11-28",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -7349,7 +7282,7 @@
       "ats_slug": "point72",
       "posted_at": "2026-05-12T10:30:05-04:00",
       "updated_at": "2026-11-25T21:10:54-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "researcher"
@@ -7377,7 +7310,7 @@
       "ats_slug": "point72",
       "posted_at": "2023-11-20T13:23:03-05:00",
       "updated_at": "2026-11-09T22:51:55-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "data scientist"
@@ -7410,7 +7343,7 @@
       "ats_slug": "point72",
       "posted_at": "2024-08-15T16:56:42-04:00",
       "updated_at": "2026-11-09T22:51:55-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -7441,7 +7374,7 @@
       "ats_slug": "point72",
       "posted_at": "2024-08-15T17:00:07-04:00",
       "updated_at": "2026-11-09T22:51:55-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -7472,7 +7405,7 @@
       "ats_slug": "point72",
       "posted_at": "2023-12-15T09:26:33-05:00",
       "updated_at": "2026-11-09T22:51:55-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "data scientist"
@@ -7505,7 +7438,7 @@
       "ats_slug": "point72",
       "posted_at": "2026-09-22T02:04:46-04:00",
       "updated_at": "2026-11-26T01:58:36-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -7535,7 +7468,7 @@
       "ats_slug": "point72",
       "posted_at": "2026-11-22T20:53:47-05:00",
       "updated_at": "2026-12-07T01:49:52-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "researcher"
@@ -7563,7 +7496,7 @@
       "ats_slug": "point72",
       "posted_at": "2026-11-17T04:37:35-05:00",
       "updated_at": "2026-11-26T01:58:18-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -7591,7 +7524,7 @@
       "ats_slug": "point72",
       "posted_at": "2026-01-14T13:29:51-05:00",
       "updated_at": "2026-11-09T22:51:55-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "research"
@@ -7620,7 +7553,7 @@
       "ats_slug": "polymer-capital",
       "posted_at": "2026-06-23",
       "updated_at": "2026-06-23",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -7646,7 +7579,7 @@
       "ats_slug": "polymer-capital",
       "posted_at": "2026-08-05",
       "updated_at": "2026-08-05",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -7672,7 +7605,7 @@
       "ats_slug": "polymer-capital",
       "posted_at": "2026-06-23",
       "updated_at": "2026-06-23",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -7698,7 +7631,7 @@
       "ats_slug": "polymer-capital",
       "posted_at": "2026-06-23",
       "updated_at": "2026-06-23",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -7724,7 +7657,7 @@
       "ats_slug": "schonfeld",
       "posted_at": "2026-09-21T08:06:00-04:00",
       "updated_at": "2026-12-07T08:56:39-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -7752,7 +7685,7 @@
       "ats_slug": "schonfeld",
       "posted_at": "2026-08-18T17:22:57-04:00",
       "updated_at": "2026-12-07T08:56:39-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "strategist"
@@ -7781,7 +7714,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2020-12-21T04:26:42-05:00",
       "updated_at": "2026-10-28T07:49:11-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -7814,7 +7747,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-06-14T12:28:24-04:00",
       "updated_at": "2026-11-30T11:46:02-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -7848,7 +7781,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-08-08T06:24:12-04:00",
       "updated_at": "2026-10-28T10:58:27-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -7877,7 +7810,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-06-21T03:20:50-04:00",
       "updated_at": "2026-10-28T10:56:58-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -7909,7 +7842,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-06-21T03:20:53-04:00",
       "updated_at": "2026-10-28T10:56:58-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -7937,7 +7870,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-07-23T16:34:49-04:00",
       "updated_at": "2026-10-28T10:59:25-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "sre"
@@ -7970,7 +7903,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2023-04-18T14:27:42-04:00",
       "updated_at": "2026-10-28T11:13:08-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -7999,7 +7932,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2025-12-17T05:20:00-05:00",
       "updated_at": "2026-10-28T11:28:15-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -8027,7 +7960,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2025-06-25T00:16:04-04:00",
       "updated_at": "2026-10-28T11:08:54-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -8057,7 +7990,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2020-11-30T07:49:23-05:00",
       "updated_at": "2026-10-28T11:41:21-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8089,7 +8022,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-07-28T16:06:10-04:00",
       "updated_at": "2026-10-28T11:41:10-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8121,7 +8054,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2022-06-23T13:53:42-04:00",
       "updated_at": "2026-10-28T11:40:59-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8152,7 +8085,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-07-28T15:28:05-04:00",
       "updated_at": "2026-10-28T11:41:10-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8182,7 +8115,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-07-23T01:02:19-04:00",
       "updated_at": "2026-10-28T11:39:47-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8212,7 +8145,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2023-09-25T09:26:38-04:00",
       "updated_at": "2026-10-28T11:39:08-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8243,7 +8176,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-09-30T07:39:34-04:00",
       "updated_at": "2026-10-28T11:38:07-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8275,7 +8208,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2023-05-02T09:17:00-04:00",
       "updated_at": "2026-10-28T11:40:23-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8306,7 +8239,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2020-08-17T09:41:38-04:00",
       "updated_at": "2026-10-28T11:35:39-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8337,7 +8270,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-12-04T04:16:11-05:00",
       "updated_at": "2026-10-28T11:35:19-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8367,7 +8300,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-04-20T09:24:32-04:00",
       "updated_at": "2026-10-28T11:34:27-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8396,7 +8329,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-08-08T06:25:03-04:00",
       "updated_at": "2026-10-28T10:58:27-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8429,7 +8362,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-05-05T04:11:44-04:00",
       "updated_at": "2026-10-28T11:34:17-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8458,7 +8391,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-11-09",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -8489,7 +8422,7 @@
       "ats_slug": "sig",
       "posted_at": "2026-07-28",
       "updated_at": "2026-12-01",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -8519,7 +8452,7 @@
       "ats_slug": "sig",
       "posted_at": "2026-10-26",
       "updated_at": "2026-12-01",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "pricing"
@@ -8549,7 +8482,7 @@
       "ats_slug": "sig",
       "posted_at": "2026-09-30",
       "updated_at": "2026-12-01",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -8578,7 +8511,7 @@
       "ats_slug": "sig",
       "posted_at": "2026-10-26",
       "updated_at": "2026-12-04",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -8608,7 +8541,7 @@
       "ats_slug": "sig",
       "posted_at": "2026-08-25",
       "updated_at": "2026-12-01",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -8637,7 +8570,7 @@
       "ats_slug": "sig",
       "posted_at": "2026-08-03",
       "updated_at": "2026-12-01",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -8666,7 +8599,7 @@
       "ats_slug": "sig",
       "posted_at": "2026-10-23",
       "updated_at": "2026-12-01",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -8692,7 +8625,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-11-30",
       "updated_at": "",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -8725,7 +8658,7 @@
       "ats_slug": "virtu",
       "posted_at": "2020-03-12T01:23:13-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8755,7 +8688,7 @@
       "ats_slug": "virtu",
       "posted_at": "2020-10-22T05:49:06-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8785,7 +8718,7 @@
       "ats_slug": "virtu",
       "posted_at": "2026-05-04T04:49:26-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -8814,7 +8747,7 @@
       "ats_slug": "virtu",
       "posted_at": "2021-07-29T13:14:20-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -8844,7 +8777,7 @@
       "ats_slug": "virtu",
       "posted_at": "2021-07-15T20:55:20-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8874,7 +8807,7 @@
       "ats_slug": "worldquant",
       "posted_at": "2023-05-08T10:36:28-04:00",
       "updated_at": "2026-05-04T13:20:10-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -8908,7 +8841,7 @@
       "ats_slug": "worldquant",
       "posted_at": "2023-05-11T14:21:04-04:00",
       "updated_at": "2026-05-04T13:20:10-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -8940,7 +8873,7 @@
       "ats_slug": "worldquant",
       "posted_at": "2026-03-19T09:20:16-04:00",
       "updated_at": "2026-11-30T10:49:25-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineering"
@@ -8970,7 +8903,7 @@
       "ats_slug": "xtxmarketstechnologies",
       "posted_at": "2026-03-09T12:32:38-04:00",
       "updated_at": "2026-06-23T09:35:44-04:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -9001,7 +8934,7 @@
       "ats_slug": "xtxmarketstechnologies",
       "posted_at": "2026-07-22T04:51:54-04:00",
       "updated_at": "2026-11-17T05:38:37-05:00",
-      "fetched_at": "2026-12-13T07:37:48Z",
+      "fetched_at": "2026-12-13T13:34:51Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
