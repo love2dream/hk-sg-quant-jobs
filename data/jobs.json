@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "fetched_at": "2026-12-30T06:46:22Z",
-  "generated_at": "2026-12-30T06:46:22Z",
+  "fetched_at": "2026-12-30T14:32:54Z",
+  "generated_at": "2026-12-30T14:32:54Z",
   "total_jobs": 287,
   "filters": {
     "locations": [
@@ -17,16 +17,16 @@
   },
   "dedupe": {
     "strategy": "canonical_url -> company+title+location; official > aggregator > LinkedIn; then completeness",
-    "candidates": 384,
+    "candidates": 383,
     "kept": 287,
-    "removed_total": 97,
+    "removed_total": 96,
     "by_url": 68,
-    "by_identity": 29,
+    "by_identity": 28,
     "by_id": 0,
     "merged_groups": 64,
     "largest_group": 16,
-    "official_source_preferred": 10,
-    "completeness_preferred": 44,
+    "official_source_preferred": 8,
+    "completeness_preferred": 45,
     "stable_order_preferred": 43,
     "fields_enriched": 0,
     "distinct_descriptions_collapsed": 11,
@@ -40,11 +40,11 @@
     "funds_error": 1,
     "funds_needs_playwright": 4,
     "raw_jobs": 1499,
-    "dropped_location": 940,
-    "dropped_quant": 117,
-    "dropped_level": 58,
-    "duplicates_removed": 97,
-    "dedupe_candidates": 384,
+    "dropped_location": 939,
+    "dropped_quant": 115,
+    "dropped_level": 62,
+    "duplicates_removed": 96,
+    "dedupe_candidates": 383,
     "total_jobs": 287,
     "apify_cache_jobs": 0,
     "apify_cache_kept": 0,
@@ -56,26 +56,26 @@
       "polymer_api": 5
     },
     "by_location": {
-      "Hong Kong": 175,
-      "Singapore": 139
+      "Hong Kong": 172,
+      "Singapore": 143
     },
     "by_employer_type": {
-      "agency": 51,
-      "direct": 236
+      "agency": 46,
+      "direct": 241
     },
-    "elapsed_seconds": 120.76,
+    "elapsed_seconds": 120.85,
     "dedupe": {
       "strategy": "canonical_url -> company+title+location; official > aggregator > LinkedIn; then completeness",
-      "candidates": 384,
+      "candidates": 383,
       "kept": 287,
-      "removed_total": 97,
+      "removed_total": 96,
       "by_url": 68,
-      "by_identity": 29,
+      "by_identity": 28,
       "by_id": 0,
       "merged_groups": 64,
       "largest_group": 16,
-      "official_source_preferred": 10,
-      "completeness_preferred": 44,
+      "official_source_preferred": 8,
+      "completeness_preferred": 45,
       "stable_order_preferred": 43,
       "fields_enriched": 0,
       "distinct_descriptions_collapsed": 11,
@@ -109,7 +109,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-25",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 7,
       "matched_keywords": [
         "quant",
@@ -146,7 +146,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 6,
       "matched_keywords": [
         "quantitative",
@@ -181,7 +181,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-28",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 5,
       "matched_keywords": [
         "quantitative",
@@ -214,7 +214,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -250,7 +250,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-25",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -286,7 +286,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-27",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 4,
       "matched_keywords": [
         "quant",
@@ -322,7 +322,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-02",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -358,7 +358,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -392,7 +392,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2025-03-26T00:00:00Z",
       "updated_at": "2025-03-26T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -427,7 +427,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -463,7 +463,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-07-11T08:07:31-04:00",
       "updated_at": "2026-10-28T07:52:14-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 4,
       "matched_keywords": [
         "quant",
@@ -496,7 +496,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-11-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 4,
       "matched_keywords": [
         "quantitative",
@@ -530,7 +530,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 4,
       "matched_keywords": [
         "quant",
@@ -563,7 +563,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-09-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 4,
       "matched_keywords": [
         "quant",
@@ -594,7 +594,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-27",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 4,
       "matched_keywords": [
         "quant",
@@ -626,7 +626,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-27",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -657,7 +657,7 @@
       "ats_slug": "ambergroup",
       "posted_at": "2023-02-10T11:52:57Z",
       "updated_at": "2023-02-10T11:52:57Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -685,7 +685,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -720,7 +720,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-23",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -731,40 +731,6 @@
         "options",
         "futures",
         "equities"
-      ]
-    },
-    {
-      "id": "eFC:efc:0JjKOWU55CWJEece",
-      "title": "C++ Developer – High Frequency Trading Hedge Fund - Hong Kong / Singapore",
-      "company": "BAH Partners",
-      "employer_type": "agency",
-      "location": "Hong Kong",
-      "locations": [
-        "Hong Kong"
-      ],
-      "city_key": "hong_kong",
-      "department": "Permanent",
-      "description": "C++ Quantitative Developer – High Frequency Trading Hedge Fund - Hong Kong / Singapore My client is a leading global hedge fund. They focus on low latency options market making, futures market making, delta 1 trading and execution services. As they continue to expand in Asia, they are looking for a senior C++ developer to join their team, in Hong Kong / Singapore. This team are at the technological forefront of electronic trading, and are looking for talent that will help them continue to push the boundaries of what is achievable. You will be working alongside our traders, quant researchers, and other engineers to come up with innovative solutions to the challenging problems they face daily. The role Developing and enhancing state-of-the-art low latency trading systems. Work will involve working closely with quants and trader on strategy development / optimization and the development of trading system infrastructure. Think: new products, new markets, new trading strategies. Incentives Opportunity to work at one of the most successful global prop / electronic trading firms, globally. Opportunity to work with some of the best traders, quantitative strategists, and technologists in the prop trading space. People that have joined this firm recently have come from top trading firms, Silicon Valley start-ups, research labs, and academia. Qualifications Solid understanding of algorithms, computer networks, architecture and operating systems Excellent C/C++ development skills (on Linux systems strongly preferred). Preference for: Public tech activity (e.g. Stack Overflow contributions, GitHub projects, etc) Strong background in any of the following: Mathematics and statistics Ultra low latency development Kernel hacking Distributed computing In short, this is a great chance to leave the monotony of the large bulge bracket banks behind, and join a world class prop trading shop. You will work with exceptional people and have high business visibility and impact. The working hours are great, and the chance to put your thoughts and ideas into practice here are unparalleled. You can have a direct and meaningful impact on this organization’s technology strategies and direction, whilst working in a collaborative team with like-minded people. BAH Partners specialize in placing the leading technology and quantitative talent into Asia Pacific’s premier financial and technology-driven organizations. If you would like more information, or to confidentially discuss your career options, please contact me at noel.lau@bahpartners.com / +852 98342181. Follow us @ https://hk.linkedin.com/company/bah www.bahpartners.com",
-      "url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-C_Developer_%E2%80%93_High_Frequency_Trading_Hedge_Fund_-_Hong_Kong__Singapore.id25110118",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-C_Developer_%E2%80%93_High_Frequency_Trading_Hedge_Fund_-_Hong_Kong__Singapore.id25110118",
-      "career_url": "https://www.efinancialcareers.com",
-      "source": "eFC",
-      "ats_slug": "efc",
-      "posted_at": "2026-12-28",
-      "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
-      "quant_score": 3,
-      "matched_keywords": [
-        "trading",
-        "high frequency",
-        "developer"
-      ],
-      "tags": [
-        "c++",
-        "linux",
-        "low latency",
-        "options",
-        "futures"
       ]
     },
     {
@@ -786,7 +752,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-25",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "trading",
@@ -798,6 +764,69 @@
         "c++",
         "sql",
         "options"
+      ]
+    },
+    {
+      "id": "eFC:efc:CwpJf9onRhR8lYxq",
+      "title": "Engineer, Trading Operations, Execution Technology",
+      "company": "Balyasny Asset Management LP",
+      "employer_type": "direct",
+      "location": "Singapore",
+      "locations": [
+        "Singapore"
+      ],
+      "city_key": "singapore",
+      "department": "Permanent",
+      "description": "This role is primarily centered on production engineering and trading support. The ideal candidate will have experience supporting business-critical, real-time systems in production, with strong skills in monitoring, incident response, troubleshooting, automation, system behavior analysis, and operational control. They will work closely with trading, Quantitative Researchers, and developers to ensure the platform is stable, well monitored, and responsive to front-office needs. Key Responsibilities Provide production support for a high-performance, low-latency trading platform in a live trading environment. Monitor system health, trading workflows, and platform behavior to ensure reliability and rapid issue detection. Respond to production incidents, drive triage and resolution, and coordinate effectively across trading, development, and infrastructure teams. Support front-office users by investigating trading issues, answering workflow questions, and helping resolve time-sensitive production problems. Own and improve monitoring, alerting, telemetry, and operational dashboards across the trading platform. Develop and enhance automation, runbooks, and operational tools to improve supportability and reduce operational risk. Perform root cause analysis on production issues and drive follow-up actions to improve platform resilience. Support release processes, change management, and controlled production rollouts. Monitor and investigate data quality, platform behavior, and workflow exceptions across trading and market data processes. Partner with engineering teams to improve recoverability, observability, and operational readiness of trading applications. Help define and maintain operational standards, support procedures, and production controls. Required Qualifications Strong experience in production engineering, SRE, or application support within real-time or trading environments. Experience supporting business-critical production systems with a strong sense of urgency and ownership. Strong understanding of monitoring, observability, alerting, incident management, and root cause analysis. Experience supporting front-office users in a fast-paced environment. Strong troubleshooting skills across application and system behavior in a Linux environment Strong attention to detail, operational discipline, and focus on platform stability. Ability to work effectively with trading, Quantitative Researchers, and software engineering teams. Scripting or automation experience in Python or similar. What We Offer: A dynamic role at the forefront of technology transition in the financial sector. Opportunities for professional growth in a supportive and innovative environment. Competitive compensation and benefits package. Exposure to cutting-edge technologies and systems",
+      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Engineer_Trading_Operations_Execution_Technology.id25125293",
+      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Engineer_Trading_Operations_Execution_Technology.id25125293",
+      "career_url": "https://www.efinancialcareers.com",
+      "source": "eFC",
+      "ats_slug": "efc",
+      "posted_at": "2026-12-30",
+      "updated_at": "",
+      "fetched_at": "2026-12-30T14:32:54Z",
+      "quant_score": 3,
+      "matched_keywords": [
+        "trading",
+        "execution",
+        "engineer"
+      ],
+      "tags": [
+        "python",
+        "linux"
+      ]
+    },
+    {
+      "id": "eFC:efc:7vxgnX3Lujm14Zol",
+      "title": "Quantitative Researcher, Systematic Index Options",
+      "company": "Balyasny Asset Management LP",
+      "employer_type": "direct",
+      "location": "Singapore",
+      "locations": [
+        "Singapore"
+      ],
+      "city_key": "singapore",
+      "department": "Permanent",
+      "description": "Role overview The Quantitative Researcher will develop automated alpha-generation and optimisation capabilities for an index-options trading team. Working closely with the portfolio manager and traders, the researcher will develop and evaluate quantitative ideas and translate them into practical systematic trading strategies. Job description Responsibilities include, but are not limited to: Researching quantitative signals and systematic trading opportunities in index options and related markets. Developing models and methods for automated alpha generation and strategy optimisation. Building research analyses and backtests to evaluate the robustness and trading relevance of proposed strategies. Working with traders to translate research findings into improvements to live strategies. Developing research tools and clearly communicating findings, assumptions and limitations. REQUIREMENTS Experience in quantitative research or systematic trading, ideally within a quantitative trading firm. Strong quantitative, analytical and programming skills, with the ability to implement and test research ideas. A quantitative background in a STEM discipline, particularly computer science, machine learning or the physical sciences. Options or index-market experience preferred; relevant futures or delta-one experience will also be considered. Familiarity with high- or mid-frequency trading would be advantageous. A collaborative approach and an interest in connecting research with live trading outcomes.",
+      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Quantitative_Researcher_Systematic_Index_Options.id25125221",
+      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Quantitative_Researcher_Systematic_Index_Options.id25125221",
+      "career_url": "https://www.efinancialcareers.com",
+      "source": "eFC",
+      "ats_slug": "efc",
+      "posted_at": "2026-12-30",
+      "updated_at": "",
+      "fetched_at": "2026-12-30T14:32:54Z",
+      "quant_score": 3,
+      "matched_keywords": [
+        "quantitative",
+        "researcher",
+        "systematic"
+      ],
+      "tags": [
+        "machine learning",
+        "options",
+        "futures"
       ]
     },
     {
@@ -817,9 +846,9 @@
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -852,7 +881,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-27",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -885,7 +914,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-27",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -919,7 +948,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-26",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -951,7 +980,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-02",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -963,36 +992,6 @@
         "c++",
         "equities",
         "backtesting"
-      ]
-    },
-    {
-      "id": "eFC:efc:vL1eIrusXa5VdLYn",
-      "title": "Senior C++ Systems Engineer – Systematic Trading (APAC)",
-      "company": "Executive Access",
-      "employer_type": "agency",
-      "location": "Hong Kong",
-      "locations": [
-        "Hong Kong"
-      ],
-      "city_key": "hong_kong",
-      "department": "Permanent",
-      "description": "Role Overview Our client is looking for a hands-on Senior C++ Engineer to build and optimize latency-sensitive trading infrastructure. Working closely with quantitative researchers, traders, and core developers, you will own critical components across market data ingestion, order execution, and real-time event processing—while helping guide architectural decisions and mentor fellow engineers. Key Responsibilities Real-Time Core Engineering: Build and maintain high-performance C++ components covering live data processing, event handling, and command execution. System Architecture & Design: Contribute to core technical decisions involving concurrency models, memory management, inter-process communication, and error recovery. Performance Optimization: Pinpoint system bottlenecks and lead profiling and tuning efforts to keep critical workflows responsive. Cross-Functional Collaboration: Partner closely with traders and project managers to understand mission-critical trading workflows, and work alongside backend and frontend engineers to design clean APIs and service boundaries. Code Quality & Mentorship: Conduct detailed code reviews focused on correctness, performance, and maintainability, while mentoring junior and mid-level engineers on C++ best practices and design patterns. Continuous Improvement: Contribute directly to feature delivery and system maintenance while keeping up with advancements in real-time and trading infrastructure. Requirements 7+ years of experience in system-level C++ development (C++17 or newer preferred). Proven background designing low-latency, high-throughput, high-availability systems. Deep understanding of threading models, memory layout, lock-free data structures, and CPU/cache behavior. Hands-on proficiency with system-level debugging and profiling tools. Experience authoring technical design documents and leading architectural discussions. Strong communication skills with the ability to work across backend and frontend teams, plus experience mentoring engineers and guiding large-scale system design. Solid experience with networking protocols. Familiarity with event-driven architectures, asynchronous processing, and message queues/brokers (such as ZeroMQ or Kafka).",
-      "url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Senior_C_Systems_Engineer_%E2%80%93_Systematic_Trading_APAC.id25066484",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Senior_C_Systems_Engineer_%E2%80%93_Systematic_Trading_APAC.id25066484",
-      "career_url": "https://www.efinancialcareers.com",
-      "source": "eFC",
-      "ats_slug": "efc",
-      "posted_at": "2026-12-27",
-      "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
-      "quant_score": 3,
-      "matched_keywords": [
-        "trading",
-        "systematic",
-        "engineer"
-      ],
-      "tags": [
-        "c++"
       ]
     },
     {
@@ -1014,7 +1013,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2025-07-17T21:58:55-04:00",
       "updated_at": "2026-10-07T22:53:37-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "trading",
@@ -1024,39 +1023,6 @@
       "tags": [
         "python",
         "linux"
-      ]
-    },
-    {
-      "id": "eFC:efc:C4AE8HnfqLOeTFXw",
-      "title": "Associate/AVP, Trader, Global Trading Unit, Portfolio Execution & Solutions Group - Equities",
-      "company": "GIC Private Limited",
-      "employer_type": "direct",
-      "location": "Singapore",
-      "locations": [
-        "Singapore"
-      ],
-      "city_key": "singapore",
-      "department": "Permanent",
-      "description": "GIC is one of the world's largest sovereign wealth funds. With over 2,000 employees across 11 offices around the world, we invest in more than 40 countries globally across asset classes and businesses. Working at GIC gives you exposure to an extraordinary network of the world's industry leaders. As a leading global long-term investor, we Work at the Point of Impact for Singapore's financial future, and the communities we invest in worldwide. Portfolio Execution & Solutions Group We have teams in Singapore, London and New York, and we provide a full spectrum of services for the Total Portfolio. These include trading and structured advisory, funding and liquidity management, securities lending, beta management, portfolio rebalancing, applied quantitative research, and counterparty relationship management. We also deliver systematic portfolio solutions and innovation, such as portfolio construction techniques and tail-risk management, to strengthen total portfolio construction and resilience. Global Trading Unit The Global Trading Unit (GTU) is GIC's execution and trading solutions team, turning investment ideas into trades across asset classes. As the bridge between investment teams and the market, we drive smart execution, innovative trading solutions and actionable market intelligence. Powered by our traders, technology and deep market connectivity, we trade with precision across global markets, delivering best execution for GIC's portfolios. What impact can you make in this role? You will be part of a team that seeks to deliver top-tier trade execution, to efficiently manage total portfolio liquidity, and to translate investment ideas into optimal portfolio outcomes for GIC. We are looking for a candidate with a solid understanding and experience in trading, along with strong analytical and programming skills, to join the GTU team in Singapore as a Trader that focuses on Asia-Pacific equities trading across cash and derivative instruments. What will you do as an Associate / AVP? • Partner closely with GIC's portfolio managers across the globe to solution for and execute trades during the Asia Timezone across Asia-Pacific equity markets, spanning cash, programs, options, swaps, and futures, utilising a range of execution methods (both voice and electronic) • Harvest and deliver differentiated market intelligence on single stocks, sectors, and macro themes across Asia-Pacific markets to GIC's portfolio managers, deal teams and senior management • Navigate the diverse market structures, trading regulations, and liquidity profiles across Asia-Pacific markets' microstructure to deliver best execution outcomes • Work closely with colleagues from Execution and Research Advisory (ERA) to gain insights from GTU's trading data to continuously sharpen execution, and improve upon GTU's trading technology suite, leveraging AI to optimise processes in areas such as automated trading, pre- and post-trade checks, and market surveillance • Build and maintain strong relationships with GIC's counterparties and liquidity providers via strong interpersonal and communication skills What qualifications or skills should you possess in this role? • 4+ years of relevant trading experience, preferably in Asia-Pacific equity markets; experience in Equity Derivatives and Delta One products would be desirable • Excellent oral and written communication with strong negotiation skills; effective in building interpersonal relationships to positively impact business outcomes • Exceptional problem-solving and critical thinking skills, with strong attention to detail • Sound judgement in managing intra-day and inter-day market timing risk to deliver strong execution outcomes • Passion for gaining insights from data, with experience using AI tools (e.g. AI coding assistants, large language models) to automate workflows and optimise trading processes; working knowledge of Python would be a plus • Self-motivated, team-oriented and solutions-driven, with the curiosity to challenge the status quo and proactively tackle complex execution and process problems Work at the Point of Impact We need to be forward-looking to attract the right people to help us become the Leading Global Long-term Investor. Join our ambitious, agile, and diverse teams - be empowered to push boundaries and pursue innovative ideas, share your views, and be heard. Be anchored on our PRIME Values: Prudence, Respect, Integrity, Merit and Excellence, which guides us in how we make our day-to-day decisions. We strive to inspire. To make an impact. . Flexibility at GIC At GIC, our offices are vibrant hubs for ideation, professional growth, and interpersonal connection. At the same time, we believe that flexibility allows us to do our best work and be our best selves. Thus, our teams come into the office four days per week to harness the benefits of in-person collaboration, but have the flexibility to choose which days they work from home and adjust this arrangement as situational needs arise. GIC is an equal opportunity employer As an employer, we passionately believe every individual brings with them unique diversity of thought and perspectives to meaningfully enrich perspectives of GIC teams to drive competitive performance. An inclusive environment yields exceptional contribution. Learn more about our Portfolio Execution and Solutions Group Department here: https://gic.careers/departments/portfolio-execution-solutions-group/",
-      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-AssociateAVP_Trader_Global_Trading_Unit_Portfolio_Execution__Solutions_Group_-_Equities.id24990829",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-AssociateAVP_Trader_Global_Trading_Unit_Portfolio_Execution__Solutions_Group_-_Equities.id24990829",
-      "career_url": "https://www.efinancialcareers.com",
-      "source": "eFC",
-      "ats_slug": "efc",
-      "posted_at": "2026-12-29",
-      "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
-      "quant_score": 3,
-      "matched_keywords": [
-        "trader",
-        "trading",
-        "execution"
-      ],
-      "tags": [
-        "python",
-        "options",
-        "futures",
-        "equities"
       ]
     },
     {
@@ -1078,7 +1044,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "systematic",
@@ -1113,7 +1079,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-26",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1148,7 +1114,7 @@
       "ats_slug": "imc",
       "posted_at": "2026-02-20T00:48:10-05:00",
       "updated_at": "2026-12-15T02:58:24-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1182,7 +1148,7 @@
       "ats_slug": "imc",
       "posted_at": "2026-02-20T22:56:40-05:00",
       "updated_at": "2026-12-15T02:58:24-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1215,7 +1181,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2023-06-13T16:46:07-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "research",
@@ -1247,7 +1213,7 @@
       "ats_slug": "jumptrading",
       "posted_at": "2024-07-22T01:13:56-04:00",
       "updated_at": "2026-11-20T07:44:30-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1281,7 +1247,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-20T00:00:00Z",
       "updated_at": "2026-10-20T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1312,7 +1278,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-07-24T00:00:00Z",
       "updated_at": "2026-07-24T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1346,7 +1312,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-22T00:00:00Z",
       "updated_at": "2026-10-22T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1378,7 +1344,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-08-14T00:00:00Z",
       "updated_at": "2026-08-14T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1411,7 +1377,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1442,7 +1408,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1473,7 +1439,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1504,7 +1470,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-07-10T00:00:00Z",
       "updated_at": "2026-07-10T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1535,7 +1501,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-04-29T00:00:00Z",
       "updated_at": "2026-04-29T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "trading",
@@ -1569,7 +1535,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-22T00:00:00Z",
       "updated_at": "2026-10-22T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "systematic",
@@ -1599,9 +1565,9 @@
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "trading",
@@ -1631,9 +1597,9 @@
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1666,7 +1632,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-28",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1697,7 +1663,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-28",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1728,7 +1694,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-28",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1761,7 +1727,7 @@
       "ats_slug": "point72",
       "posted_at": "2025-06-04T12:20:58-04:00",
       "updated_at": "2026-12-18T11:28:47-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1794,7 +1760,7 @@
       "ats_slug": "point72",
       "posted_at": "2026-12-21T23:10:20-05:00",
       "updated_at": "2026-12-21T23:10:20-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "research",
@@ -1824,7 +1790,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-27",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1854,7 +1820,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -1885,9 +1851,9 @@
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1918,7 +1884,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "trader",
@@ -1948,7 +1914,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -1982,7 +1948,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2021-07-06T12:41:19-04:00",
       "updated_at": "2026-12-01T05:46:51-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -2013,7 +1979,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2019-10-23T15:06:31-04:00",
       "updated_at": "2026-10-28T07:39:47-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -2046,7 +2012,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-10-28T11:10:11-04:00",
       "updated_at": "2026-10-28T11:10:11-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -2079,7 +2045,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-11-26T03:41:02-05:00",
       "updated_at": "2026-11-26T03:41:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -2110,7 +2076,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-10-03",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quant",
@@ -2141,7 +2107,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 3,
       "matched_keywords": [
         "quantitative",
@@ -2152,36 +2118,6 @@
         "python",
         "c++",
         "rust"
-      ]
-    },
-    {
-      "id": "eFC:efc:FvpoaV9nYFpXk3t8",
-      "title": "Portfolio Manager, Derivatives (AIA Investment Management)",
-      "company": "AIA Singapore Private Limited",
-      "employer_type": "direct",
-      "location": "Singapore",
-      "locations": [
-        "Singapore"
-      ],
-      "city_key": "singapore",
-      "department": "Permanent",
-      "description": "FIND YOUR 'BETTER' AT AIA We don't simply believe in being 'The Best'. We believe in better - because there's no limit to how far 'better' can take us. We believe in empowering every one of our people to find their 'better' - in the work they do, the career they build, the life they live and the difference they make. So that together we can support even more people - including our own - to live Healthier, Longer, Better Lives. If you believe in better, we'd love to hear from you. About the Role Join us as Portfolio Manager, Derivatives at AIA Investment Management! Background: Over the past 5 years, AIA Group has deployed one of the largest and most complex Derivatives Program in Asia Pacific, supported by best-in-class operating model and professional expertise. In a complex environment of regulatory evolutions, rapidly changing markets regimes and regular innovation in insurance products, the usage of Derivatives is expected to continue to increase significantly across AIA Group, both in size and in sophistication in the coming years. Department: The Derivatives Centre of Excellence is the established centralized Group function, embedded within the Group's Asset Management Company AIA Investment Management Pte Ltd in Singapore. Its mission is to enhance the risk and capital adjusted returns for AIA's shareholders and policyholders through efficient and risk-managed usage of Derivatives solutions, under significant constraints. This mission is fulfilled through the modelling and the structuring of derivatives-based solutions, and the dynamic management of Derivatives portfolios. Position: The incumbent will be responsible for: \\t• Designing, modelling, structuring and advising on derivatives-based strategies and solutions for Group functions and AIA BUs, mostly for complex LDI-ALM and Efficient Portfolio Management purposes. \\t• Designing and managing new generations of index-linked and protected investment products, contributing significantly to idea generation, differentiation, and a reduction of the time-to-market of those products. \\t• Managing cross-asset derivatives portfolios outsourced by AIA Insurance Business Units to AIA IM, blending a proper perspective on financial and derivatives markets and an effective and disciplined risk management approach, \\t• Managing proactively Collateral requirements (anticipating the needs, managing collateral pools, executing collateral transformation trades), \\t• Developing required front-office derivatives analytics and quantitative tools. Responsibilities Derivatives Solutions: Design and optimize AIA's derivatives strategies, leveraging on a deep understanding of relative economic value, liquidity, and geographical nuances between different derivatives instruments. Help stakeholders to define, model and quantify the objectives of such derivative strategies and suggest and similarly quantify alternatives for decision makers on such trades. Index-Linked Products Solutions & Management Analyze, design and propose innovative index-linked investment products to AIA Business Units. The process requires a systematic quantitative and qualitative analysis of systematic strategies, and the structuring of options-based payoffs. Operationalize and manage associated portfolios. Derivatives & Collateral Portfolio Management: Manage directly or assist the lead portfolio manager on linear and non-linear derivatives portfolios, across asset classes, in line with portfolio mandates benchmarks and key risk metrics, following a rigorous investment process based on a deep understanding of macro and markets environments, and a disciplined risk management approach. In particular, the position-holder will manage efficiently cash and collateral resources ancillary to derivatives portfolios: assess adequacy of collateral pools with internal and external requirements, optimize collateral portfolios and perform collateral transformation to ensure compliance and economic efficiency of the activity. Derivatives Analytics Infrastructure: Support the development of the Derivatives and collateral infrastructure, in particular derivatives analytics, portfolio management tools and systematic investment strategies analytics, Support the rollout and setup of new Enterprise-wide Investment and Derivatives Management systems. Requirements Minimum of 10 years' experience of structuring or managing linear and non-linear Derivatives based solutions and portfolios (cross-asset preferred), preferably on the sell side. Excellent expertise in all technical aspects of derivatives (markets knowledge, modelling and pricing), including complex structures and XVA, ideally combined with an experience in developing Derivatives analytics with Numerix and Python. Knowledge in investment-linked insurance products, systematic strategies, ALM and LDI strategies, insurance related regulations (ICS and IFRS) preferred. Actuarial sciences knowledge a plus but non-essential. Understanding of collateral management and optimization, impact on derivatives pricing, funding markets (repo, securities lending) Excellent interpersonal skills and unquestionable team player; intellectually curious, details oriented, analytical thinker, proactive and delivery focused. Proven capability to navigate large and complex organizations. Financial Engineering background preferred. CFMAS module 3 preferred but nonessential. Believe in better with AIA. If you work at AIA, you play an important part in this movement. Which is why we give you every opportunity to learn, grow and shape your career - your way! #LI-JY1 Build a career with us as we help our customers and the community live Healthier, Longer, Better Lives. You must provide all requested information, including Personal Data, to be considered for this career opportunity. Failure to provide such information may influence the processing and outcome of your application. You are responsible for ensuring that the information you submit is accurate and up-to-date.",
-      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Portfolio_Manager_Derivatives_AIA_Investment_Management.id24696533",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Portfolio_Manager_Derivatives_AIA_Investment_Management.id24696533",
-      "career_url": "https://www.efinancialcareers.com",
-      "source": "eFC",
-      "ats_slug": "efc",
-      "posted_at": "2026-12-28",
-      "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
-      "quant_score": 2,
-      "matched_keywords": [
-        "portfolio manager",
-        "derivatives"
-      ],
-      "tags": [
-        "python",
-        "options"
       ]
     },
     {
@@ -2203,7 +2139,7 @@
       "ats_slug": "akunacapital",
       "posted_at": "2025-01-13T00:07:23-05:00",
       "updated_at": "2026-12-15T23:42:53-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2236,7 +2172,7 @@
       "ats_slug": "ambergroup",
       "posted_at": "2022-04-07T07:32:46Z",
       "updated_at": "2022-04-07T07:32:46Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "trading",
@@ -2263,7 +2199,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2296,7 +2232,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2330,7 +2266,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-12",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2364,7 +2300,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -2393,7 +2329,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -2402,7 +2338,7 @@
       "tags": []
     },
     {
-      "id": "eFC:efc:AJdfFMmaH3SUAFUS",
+      "id": "eFC:efc:LQIhDE8IfzC32LmP",
       "title": "Quantitative Risk and Portfolio Construction Management – Global Trading Platform",
       "company": "Ashford Benjamin Ltd",
       "employer_type": "direct",
@@ -2413,14 +2349,14 @@
       "city_key": "hong_kong",
       "department": "Permanent",
       "description": "Ashford Benjamin is partnering with a global top-tier trading platform to appoint a Quantitative Risk and Portfolio Construction Manager to their expanding APAC desk in Hong Kong. In this role, you will work closely with Portfolio Managers to oversee the risk of APAC business. Your primary responsibility is to maintain the balance between portfolio construction and active trading risk, ensuring that all positions remain within mandate limits while optimizing for performance, managing the portfolio by utilizing factor models to decompose alpha and risk drivers, and you will apply optimization techniques to enhance portfolio efficiency. Beyond portfolio construction, you will be responsible for managing day-to-day trading risks, including monitoring real-time intraday exposure, liquidity constraints, and concentration risks. You will also build and maintain sophisticated risk engines and reporting tools—using Python and SQL—to perform stress testing, scenario analysis, and VaR monitoring. By providing both pre-trade impact analysis and post-trade attribution, you will serve as a key advisor to the trading desk, helping to navigate market volatility and refine long-term investment strategies. To be successful in this position, you must have strong experience in Portfolio Risk or Quantitative Risk management with a proven track record in APAC Equities, candidates coming from quantitative research, portfolio management, Central Risk Book or trading background will also be considered. You should possess a deep, practical understanding of factor models, portfolio construction, and optimization techniques, alongside hands-on experience managing active trading-related risks such as Greeks, volatility, and market impact. Advanced proficiency in Python and SQL is essential, as you will be expected to build and maintain scalable risk tools using large trading datasets. Please send your CV to Vivian Chen at vchen@ashford-benjamin.com, or call +852 2315 9503 for a confidential discussion.",
-      "url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Quantitative_Risk_and_Portfolio_Construction_Management_%E2%80%93_Global_Trading_Platform.id25028145",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Quantitative_Risk_and_Portfolio_Construction_Management_%E2%80%93_Global_Trading_Platform.id25028145",
+      "url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Quantitative_Risk_and_Portfolio_Construction_Management_%E2%80%93_Global_Trading_Platform.id24954367",
+      "apply_url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Quantitative_Risk_and_Portfolio_Construction_Management_%E2%80%93_Global_Trading_Platform.id24954367",
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-27",
+      "posted_at": "2026-12-28",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2451,7 +2387,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-25",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2461,6 +2397,199 @@
         "python",
         "c++",
         "machine learning"
+      ]
+    },
+    {
+      "id": "eFC:efc:Tkk1SSe3zKsbFD2L",
+      "title": "Data Engineer, Multi-Asset Arbitrage",
+      "company": "Balyasny Asset Management LP",
+      "employer_type": "direct",
+      "location": "Singapore",
+      "locations": [
+        "Singapore"
+      ],
+      "city_key": "singapore",
+      "department": "Permanent",
+      "description": "The team is responsible for building, owning, and supporting a world-class data platform for our portfolio managers and their teams. We are building the suite of core components that will underpin the offering of this team for years to come. We are looking for an experienced and eager engineer to join our team in supporting this mandate. Role Overview: • Design, build, and grow the data plane for back-testing and other data-intensive applications • Handle Petabyte-level ingestion, ETL, data quality, storage, backfills, and consumption/API's • Work closely with quantitative engineers and researchers • Collaborate in a global team environment to understand, engineer, and deliver on business requirements • Strike a balance along the dimensions of feasibility, stability, scalability, and time-to-market when delivering solutions Qualifications & Requirements: • 5+ years of work experience in a data-intensive capacity, building back-testing infrastructure or similar initiatives. • Demonstratable expertise in SQL and databases, especially timeseries and big data stores. • Strong skills in Python/Rust/C++ and at least one data-manipulation library/framework (e.g., Pandas, Polars, Dask, Vaex, PySpark) • Strong debugging skills at all levels of the application stack and proven problem-solving ability • Experience architecting and building data platforms / ETLs, ideally batch as well as streaming, data lake/warehouse/lakehouse patterns • Experience with column-oriented data storage and serialization formats such as Parquet/Arrow • Experience with code optimization and performance tuning • Strong knowledge of the data components used in distributed applications (e.g., Kafka, Redis, or other messaging/caching tools) • Excellent communication skills Additional experience in the following areas is a plus: • Prior experience with ClickHouse, Snowflake, or similar • Work with financial instruments / software in areas such as research, risk management, portfolio management, reconciliation, order management, etc. • Experience building application-level code e.g., REST APIs to expose business logic • Prior usage of tooling such as Prometheus, Grafana, Sentry, etc. for distributed tracing and monitoring metrics • Experience with distributed stateful stream processing (e.g., Kafka Streams, Flink, Arroyo)",
+      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Data_Engineer_Multi-Asset_Arbitrage.id25125214",
+      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Data_Engineer_Multi-Asset_Arbitrage.id25125214",
+      "career_url": "https://www.efinancialcareers.com",
+      "source": "eFC",
+      "ats_slug": "efc",
+      "posted_at": "2026-12-30",
+      "updated_at": "",
+      "fetched_at": "2026-12-30T14:32:54Z",
+      "quant_score": 2,
+      "matched_keywords": [
+        "engineer",
+        "data engineer"
+      ],
+      "tags": [
+        "python",
+        "c++",
+        "rust",
+        "sql"
+      ]
+    },
+    {
+      "id": "eFC:efc:idImdD50IMdyaOJN",
+      "title": "Equity Volatility Quantitative Researcher",
+      "company": "Balyasny Asset Management LP",
+      "employer_type": "direct",
+      "location": "Singapore",
+      "locations": [
+        "Singapore"
+      ],
+      "city_key": "singapore",
+      "department": "Permanent",
+      "description": "ROLE OVERVIEW: BAM is seeking an experienced Quantitative Researcher with expertise in building, supporting and integrating globally accessible quant trading infrastructure. The candidate will interact with portfolio managers and quant researchers to building requisite toolkits. The optimal candidate will have prior experience at a financial services organization with an exceptional technical background and in-depth knowledge of quantitative trading systems including back testing, simulation, performance testing and market data. This person will need to be a strong communicator, able to multi-task and have the ability to excel in a fast-paced trading environment. KEY RESPONSIBILITIES Support portfolio manager and analysts in building out bespoke alpha research tools using in-house analytics Assist in the buildout of the internal analytics for D1 and Equity Derivative products Work closely with the investment team and build valuation tools and screeners to improve their trading and filtration process Test various trading strategies, perform adhoc research and deliver the results via Excel/Python framework Support trading and risk management with scenario analysis, relative value, and basis trading analytics. Work closely with business users and platform developers to capture requirements and handle onboarding and integration of vendor models and datasets Document model assumptions, code architecture, and user-facing APIs Perform with minimum supervision and exercise sound judgment Help identify and automate manual processes Unit-test, benchmark, and profile code for performance and numerical stability REQUIRED QUALIFICATIONS Master degree/PhD in a technical area, such as Math, Physics, Statistics, Engineering, Computational Finance or other quantitative discipline preferred Programming experience in Python, with the ability to test ideas and develop infrastructure for further research. C++ is desirable Understanding of listed and OTC markets for D1 and equities options as well as volatility index. Experience in local and/or stochastic vol models implementation is desirable Knowledge of statistics, including time series analysis and regressions Experience building trading tools is desirable. Experience in alpha research and signal generation is desirable THE IDEAL CANDIDATE WILL BE SOMEONE WHO DEMONSTRATES Strong desire to work collaboratively with the team Problem solving skills and ability to identify and implement appropriate solutions Ability to prioritize and manage multiple tasks and projects concurrently to meet/exceed deadline Documentation skills - ability to represent ideas, requirements, and problems in clear and concise documents Outstanding attention to detail and strong organization skills",
+      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Equity_Volatility_Quantitative_Researcher.id25125255",
+      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Equity_Volatility_Quantitative_Researcher.id25125255",
+      "career_url": "https://www.efinancialcareers.com",
+      "source": "eFC",
+      "ats_slug": "efc",
+      "posted_at": "2026-12-30",
+      "updated_at": "",
+      "fetched_at": "2026-12-30T14:32:54Z",
+      "quant_score": 2,
+      "matched_keywords": [
+        "quantitative",
+        "researcher"
+      ],
+      "tags": [
+        "python",
+        "c++",
+        "time series",
+        "stochastic",
+        "options",
+        "equities"
+      ]
+    },
+    {
+      "id": "eFC:efc:ectHPz1VC19U1WUJ",
+      "title": "Macro Software Engineer",
+      "company": "Balyasny Asset Management LP",
+      "employer_type": "direct",
+      "location": "Hong Kong",
+      "locations": [
+        "Hong Kong"
+      ],
+      "city_key": "hong_kong",
+      "department": "Permanent",
+      "description": "The Macro Technology team builds tools for portfolio managers and investment teams across research, pricing, risk, and trading. We are in the early stages of designing and starting to build the suite of core components that will underpin the offering of this team for years to come. We are looking for an experienced and eager developer to join our team in supporting this mandate. Based in Singapore, you will build core platform capabilities and work directly with investment teams, taking practical solutions from problem definition through production delivery. In this role, you will: Design, build, and maintain reusable services, APIs, libraries, and applications. Partner with portfolio managers, analysts, and quantitative researchers to integrate models and analytics into investment workflows. Own delivery and production quality, including testing, performance, reliability, and troubleshooting. Explore innovative uses of AI and coding harnesses to improve how we build and deliver software. Extend platform APIs and tools so AI agents can access data, analytics, and workflows effectively. You should bring: 5+ years of software engineering experience, strong proficiency in multiple languages specifically Python, Java, C#, C++ or Rust, and a record of delivering production applications. Experience with backend services, APIs, relational databases, and distributed systems ideally in a cloud centric environment. Excellent communication skills, strong problem-solving ability, practical judgment, and ownership from understanding user needs through delivery. Curiosity about financial markets and enthusiasm for experimenting with AI and coding harnesses. Additional experience in the following areas is a plus: Experience building RESTful APIs. Experience with PostgreSQL or other relational database technologies. Experience with FICC products and systems is a big plus. Experience working with financial market data from Bloomberg, Reuters, or similar sources. Experience in the hedge fund industry or with financial software covering research, risk management, portfolio accounting, reconciliation, or order management. Experience with Git, CI/CD, and cloud infrastructure. What we offer: A flat, low ego team that values collaboration, ownership, and delivery. You will have room to shape the platform, work directly with investment teams, and be recognized for the quality and impact of your contributions",
+      "url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Macro_Software_Engineer.id25125231",
+      "apply_url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Macro_Software_Engineer.id25125231",
+      "career_url": "https://www.efinancialcareers.com",
+      "source": "eFC",
+      "ats_slug": "efc",
+      "posted_at": "2026-12-30",
+      "updated_at": "",
+      "fetched_at": "2026-12-30T14:32:54Z",
+      "quant_score": 2,
+      "matched_keywords": [
+        "software engineer",
+        "engineer"
+      ],
+      "tags": [
+        "python",
+        "c++",
+        "rust",
+        "java",
+        "sql"
+      ]
+    },
+    {
+      "id": "eFC:efc:cezc5D2eSotus0fI",
+      "title": "Quantitative Researcher - Hong Kong / Singapore",
+      "company": "Balyasny Asset Management LP",
+      "employer_type": "direct",
+      "location": "Singapore",
+      "locations": [
+        "Singapore"
+      ],
+      "city_key": "singapore",
+      "department": "Permanent",
+      "description": "Balyasny Asset Management (BAM) is a global, multi-strategy investment Firm with over $28 billion in assets under management. We are a diversified business, with global breadth and depth. Our Firm has a clear mission: To consistently deliver uncorrelated returns in all market environments. Today, BAM employs more than 160 portfolio managers and 1,200 investment professionals across 19 offices in the U.S., Europe, the Middle East, and Asia. We are active across six investing strategies: Equities Long/Short, Equities Arbitrage, Macro, Commodities, Systematic, and Growth Equity. We also have a dedicated private investment team, BAM Elevate , and a standalone equities unit, Corbets Capital . ROLE OVERVIEW: In the role of the Quantitative Researcher, the employee reports to a Quantitative Portfolio Manager and will be responsible for the following: Key Responsibilities: Independently conduct alpha research and support the team with alpha research as needed. End-to-end development of signals, from cleaning data, signal research, to performing backtesting. Perform quantitative research and analysis on alphas across various time horizons. QUALIFICATIONS & REQUIREMENTS: Degree in Finance, Mathematics, Engineering, Computer Science, or related scientific fields from a reputable university. Minimum 3 years experience in quantitative research or quantitative development in equity strategies, knowledge of Asian equity is preferred. Proficiency in Python is required; familiarity with other major programming languages is beneficial. Experience with Japan or country - specific signals, alternative data, sector-specific knowledge, arbitrage or event-driven strategies is a plus. Collaborative, commercially savvy, and eager to learn, with a professional demeanor. Strong quantitative analytical and modeling skills.",
+      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Quantitative_Researcher_-_Hong_Kong__Singapore.id25125189",
+      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Quantitative_Researcher_-_Hong_Kong__Singapore.id25125189",
+      "career_url": "https://www.efinancialcareers.com",
+      "source": "eFC",
+      "ats_slug": "efc",
+      "posted_at": "2026-12-30",
+      "updated_at": "",
+      "fetched_at": "2026-12-30T14:32:54Z",
+      "quant_score": 2,
+      "matched_keywords": [
+        "quantitative",
+        "researcher"
+      ],
+      "tags": [
+        "python",
+        "equities",
+        "backtesting"
+      ]
+    },
+    {
+      "id": "eFC:efc:KN3pQCNli2eqK4yD",
+      "title": "Senior Quantitative Researcher, PM Engagement",
+      "company": "Balyasny Asset Management LP",
+      "employer_type": "direct",
+      "location": "Hong Kong",
+      "locations": [
+        "Hong Kong"
+      ],
+      "city_key": "hong_kong",
+      "department": "Permanent",
+      "description": "ROLE OVERVIEW PM Engagement coaches equity Portfolio Managers with a specific focus on portfolio construction, provides analytics and insights into their portfolio and process, and helps them grow their business to be successful/ profitable at BAM. The team works with teams across fundamental long/ short equity, index arbitrage, and merger arbitrage strategies. The team is involved in research on topics including equity portfolio analytics, factor/ factor model research, and analysis of best practices in the portfolio construction/ investment process. The Senior Quantitative Researcher, PM Engagement, is responsible for working with equity PMs on their portfolio construction and investment process, helping them understand their risk taking and improve their profitability and scalability. The researcher will be expected to contribute to the development of quantitative models for the analysis of portfolio risk & performance for strategies, including alternative equity strategies. Leveraging his or her excellent communications skills and deep understanding how investment process, portfolio construction and analytics impact outcomes, the researcher will be responsible for developing models, conducting analysis, and sharing insights on drivers of P&L, best practices, and portfolio construction concepts with portfolio managers and business management. The successful candidate should be passionate about equity investing with experience in Long/Short or alternative equity strategies, and possess advanced quantitative abilities, strong analytical skills, and be a strong communicator able to explain quantitative concepts and recommendations to other investment professionals. They will demonstrate a strong sense of ownership and an ability generate and execute creative ideas as the team builds analytics and tools to support and grow the business. In the role of Senior Quantitative Researcher, PM Engagement, the employee will be responsible for the following: Improving profitability and scalability of the equities business at BAM by working directly with PMs to drive performance and scale; supporting tailored analysis with quantitative research and a deep understanding of the investment process. Research: Develop models for analysis of investment process, portfolio construction, risk and return attribution for strategies Understand team investment processes and how to capture and analyze relevant data Develop analysis supported by data for individual teams and/ or using data across the business to provide analysis on best practices, insights, and areas to improve risk-adjusted returns Propose and substantiate new research ideas that can be delivered to Portfolio Managers/ Business Respond to analytical questions from portfolio managers and senior management related to risk, portfolio construction, investment process Relationships and Advising: Managing relationships with Portfolio Managers and work with them to grow and improve profitability of their business. Functioning as a representative of equity risk, interface with PMs. Ensure that views / themes are accurately represented within portfolios Encourage dialogue / communication around analytics and offensive risk taking as well as risk guidelines Communicate analysis and recommendations clearly through face-to-face meetings, presentations and written documentation with global PM teams focused on equity strategies, as well as business management Guide PMs on use of tools, concepts and leveraging resources/ analytics and insights to improve their process, portfolio construction/ hedging Project Ownership: Collaborate with other Quantitative Researchers across Risk & Development, Data, Product and Engineering teams on accessing data sets and developing tools that improve Portfolio Managers or Business efficiency, profitability, and understanding of portfolio/ risks Deliver complex projects with multiple stakeholders Provide feedback on tools and help provide specifications for new tools Qualifications: The candidate must be able to demonstrate expertise in quantitative analysis techniques including statistical analysis, experience working with market data and large data sets programmatically, and strong analytical skills. Additionally, the candidate should have experience with financial data and equity investment strategies including risk, performance attribution, and investment process. Key qualifications include: 5+ years of experience working on a team with experience understanding risk/ portfolio construction and analytics related to equity Long/ Short or other alternative equity strategies, including at least 2 years of direct interaction with risk takers or in a risk-taking role Strong programming skills for quantitative analysis Strong Python skills - including prior experience with time series analysis, managing data, and contributing to internal analysis libraries in Python Experience with SQL for managing and accessing data Proficiency with software development process and tools such as GitHub Excellent communication/ presentation skills, confidence, and ability to influence, coach, educate fundamental PMs Outstanding written and oral communication skills Interest in learning from other investment experts, using feedback to improve analysis and understanding of strategies Understanding of quantitative research & investing Superior quantitative skills demonstrated through an advanced degree (PhD or Masters) in sciences/ math/ quantitative discipline and/ or practical experience applying quantitative finance theory Experience implementing statistical models Understanding of factor models and their applications Attention to detail and passion/ grit for getting things done, digging into problems, and helping develop solutions Sense of ownership and entrepreneurialism to grow the business Passion for investing / economics / stock market = Desire to work with portfolio teams focused on equity strategies",
+      "url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Senior_Quantitative_Researcher_PM_Engagement.id25125222",
+      "apply_url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Senior_Quantitative_Researcher_PM_Engagement.id25125222",
+      "career_url": "https://www.efinancialcareers.com",
+      "source": "eFC",
+      "ats_slug": "efc",
+      "posted_at": "2026-12-30",
+      "updated_at": "",
+      "fetched_at": "2026-12-30T14:32:54Z",
+      "quant_score": 2,
+      "matched_keywords": [
+        "quantitative",
+        "researcher"
+      ],
+      "tags": [
+        "python",
+        "sql",
+        "time series",
+        "equities"
+      ]
+    },
+    {
+      "id": "eFC:efc:iGeNSaQD7SFYGj3N",
+      "title": "Trader, Systematic Index Options - Singapore",
+      "company": "Balyasny Asset Management LP",
+      "employer_type": "direct",
+      "location": "Singapore",
+      "locations": [
+        "Singapore"
+      ],
+      "city_key": "singapore",
+      "department": "Permanent",
+      "description": "Role overview The Trader will join an index-options trading team in Singapore, supporting the operation and development of systematic trading strategies. The role will work closely with the portfolio manager and quantitative researchers, with an initial focus on India and opportunities across major global indices. Job description Responsibilities include, but are not limited to: Managing mid-frequency trading strategies using systematic signals. Handling the day-to-day operation and execution of index-options strategies. Monitoring live trading, positions and risk, identifying issues and escalating them promptly. Applying options-market knowledge and quantitative analysis to improve trading decisions and execution. Working with researchers to evaluate trading ideas and translate research into live strategies. Improving trading tools, operational workflows and strategy performance. REQUIREMENTS Four years of relevant options-trading experience, preferably covering index products and India markets. Experience in high- or mid-frequency systematic trading; relevant futures or delta-one experience will also be considered. Strong quantitative problem-solving skills and a STEM background, particularly computer science, machine learning or the physical sciences. Sound judgement, attention to detail and the ability to collaborate effectively in a live trading environment. The role will be based in Singapore",
+      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Trader_Systematic_Index_Options_-_Singapore.id25125235",
+      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Trader_Systematic_Index_Options_-_Singapore.id25125235",
+      "career_url": "https://www.efinancialcareers.com",
+      "source": "eFC",
+      "ats_slug": "efc",
+      "posted_at": "2026-12-30",
+      "updated_at": "",
+      "fetched_at": "2026-12-30T14:32:54Z",
+      "quant_score": 2,
+      "matched_keywords": [
+        "trader",
+        "systematic"
+      ],
+      "tags": [
+        "machine learning",
+        "options",
+        "futures"
       ]
     },
     {
@@ -2482,7 +2611,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-27",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2514,7 +2643,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -2543,7 +2672,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-09-28T23:58:05-04:00",
       "updated_at": "2026-10-20T00:12:04-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -2576,7 +2705,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-04-27T14:16:36-04:00",
       "updated_at": "2026-08-05T11:14:34-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "trader",
@@ -2606,7 +2735,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-07-30T11:08:54-04:00",
       "updated_at": "2026-08-05T11:14:34-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2640,7 +2769,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-09-15T23:40:28-04:00",
       "updated_at": "2026-10-20T00:13:31-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2674,7 +2803,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-02",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -2704,7 +2833,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-02",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -2734,7 +2863,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-02",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -2764,7 +2893,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2026-03-11T22:23:52-04:00",
       "updated_at": "2026-10-13T04:26:15-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "trader",
@@ -2796,7 +2925,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2026-09-21T23:23:04-04:00",
       "updated_at": "2026-09-21T23:23:04-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2827,7 +2956,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2022-03-04T00:31:35-05:00",
       "updated_at": "2026-09-18T04:15:09-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2856,7 +2985,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2026-08-25T07:54:56-04:00",
       "updated_at": "2026-09-21T03:23:23-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -2888,7 +3017,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2025-11-30T21:30:37-05:00",
       "updated_at": "2026-11-08T21:08:54-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "research",
@@ -2920,7 +3049,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2025-06-26T00:56:39-04:00",
       "updated_at": "2026-11-06T00:27:40-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -2951,7 +3080,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2026-09-17T22:57:48-04:00",
       "updated_at": "2026-11-06T00:28:17-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -2980,7 +3109,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-09",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3012,7 +3141,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-25",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3043,7 +3172,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-10-17",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3074,7 +3203,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-28",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "portfolio manager",
@@ -3105,7 +3234,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "portfolio manager",
@@ -3134,7 +3263,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3161,9 +3290,9 @@
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-26",
+      "posted_at": "2026-12-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3193,7 +3322,7 @@
       "ats_slug": "gravitonresearchcapital",
       "posted_at": "2025-09-08T06:04:56-04:00",
       "updated_at": "2026-11-19T01:13:19-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "trader",
@@ -3222,7 +3351,7 @@
       "ats_slug": "gravitonresearchcapital",
       "posted_at": "2026-12-02T01:42:37-05:00",
       "updated_at": "2026-12-02T01:42:37-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3253,7 +3382,7 @@
       "ats_slug": "gravitonresearchcapital",
       "posted_at": "2023-10-03T04:18:55-04:00",
       "updated_at": "2026-11-19T01:13:19-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3285,7 +3414,7 @@
       "ats_slug": "gravitonresearchcapital",
       "posted_at": "2026-10-19T05:23:17-04:00",
       "updated_at": "2026-11-19T01:13:19-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3316,7 +3445,7 @@
       "ats_slug": "gravitonresearchcapital",
       "posted_at": "2020-02-13T02:51:15-05:00",
       "updated_at": "2026-11-19T01:13:19-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3346,7 +3475,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-28",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -3376,7 +3505,7 @@
       "ats_slug": "imc",
       "posted_at": "2026-06-26T02:38:52-04:00",
       "updated_at": "2026-12-15T02:58:24-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "machine learning",
@@ -3409,7 +3538,7 @@
       "ats_slug": "imc",
       "posted_at": "2026-02-18T21:04:06-05:00",
       "updated_at": "2026-12-15T02:58:24-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3442,7 +3571,7 @@
       "ats_slug": "imc",
       "posted_at": "2026-01-14T21:30:39-05:00",
       "updated_at": "2026-12-15T02:58:24-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3454,66 +3583,6 @@
         "low latency",
         "options",
         "futures",
-        "equities"
-      ]
-    },
-    {
-      "id": "eFC:efc:NAmJwEbCSwBlECkE",
-      "title": "Application Reliability Engineer",
-      "company": "IO Tech Solutions",
-      "employer_type": "direct",
-      "location": "Hong Kong",
-      "locations": [
-        "Hong Kong"
-      ],
-      "city_key": "hong_kong",
-      "department": "Permanent",
-      "description": "The Opportunity We are seeking a world-class Reliability Engineer to join a premierHigh-Frequency Trading (HFT) firm. In our world, we measure success in microseconds and nanoseconds. Downtime isn't just a ticket—it's a direct, measurable hit to P&L by the minute. This is not a conventional \"keeping the lights on\" role. You will sit shoulder-to-shoulder with traders, quantitative researchers, and core systems engineers, acting as the critical linchpin that keeps the global trading engine firing on all cylinders. You won't just react to problems; you will actively engineer resiliency into the fabric of one of the fastest trading environments on the planet. Why You'll Love This Role Massive P&L Impact: Your decisions directly protect (and unlock) millions in daily revenue. Every second of uptime you preserve is a tangible win for the firm. Elite Compensation: We pay at the top of the market to attract the best. Your base salary and performance-based bonuses reflect the critical nature of this role. Unmatched Autonomy: You own the room. As Incident Commander, your decisions hold authority—even when the call is filled with senior engineers, quants, or managing directors. You coordinate, delegate, and dictate the strategy. Cutting-Edge Complexity: Manage ultra-low-latency architectures, globally distributed Kubernetes clusters, and highly advanced observability stacks at a scale and speed that few firms can match. Zero Bureaucracy: We operate a flat structure. You have the standing to push back on development teams, infrastructure leads, or traders when operational standards slip. What You Will Do Proactive Resilience: Automate the repetitive parts of triage (alert enrichment, routing, and correlation) so your first-line responders are 10x faster. Obsess over monitoring gaps. If it can't be observed, it can't be traded. You will define service levels and push teams to meet rigorous SLAs. Command the Response: Take full control when things break. You assess the impact, assemble the right responders, and run the entire incident lifecycle under our Global Incident Management framework. Use your deep technical breadth (Linux, Networking, Logs) to read symptoms instantly, stabilize systems using runbooks, and escalate cleanly when issues exceed documented steps. Global Ownership: Seamlessly hand over between EMEA, AMER, and APAC under one unified incident standard. You are part of a 24/7 elite global force. What You Need to Succeed Proven Experience: Background in Production Operations, SRE, NOC/Command Centre, or Trading Operations—ideally withinHFT, financial services, or other extreme latency-sensitive environments . Command Presence: A track record of coordinating major incidents. You aren't afraid to take the microphone and guide a room of senior stakeholders toward resolution. Elite Triage Skills: You cut through assumptions under pressure. You know when to push forward and exactly when to pull in a specialist. Technical Breadth (Not Just Depth): You are dangerous enough acrossall domains (Apps, Infrastructure, Data, Connectivity) to be useful everywhere. Solid Fundamentals: Strong Linux and networking knowledge. You can read a dashboard, parse a log file, and spot the anomaly in seconds. Tooling Mastery: Hands-on with PagerDuty, Jira Service Management, Grafana, Prometheus, and log aggregation tools. Automation Mindset: Scripting proficiency (Python preferred; Bash/Go are a bonus) applied to operational workflows—not just product code. Bonus: Exposure to containerized, cloud-hosted, and bare-metal production systems (Kubernetes, Docker, GCP) is highly desirable.",
-      "url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Application_Reliability_Engineer.id25110325",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Application_Reliability_Engineer.id25110325",
-      "career_url": "https://www.efinancialcareers.com",
-      "source": "eFC",
-      "ats_slug": "efc",
-      "posted_at": "2026-12-29",
-      "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
-      "quant_score": 2,
-      "matched_keywords": [
-        "engineer",
-        "reliability engineer"
-      ],
-      "tags": [
-        "python",
-        "linux"
-      ]
-    },
-    {
-      "id": "eFC:efc:1grsSKOWAbYrCNuS",
-      "title": "Systematic Trader",
-      "company": "JAC Recruitment",
-      "employer_type": "agency",
-      "location": "Singapore",
-      "locations": [
-        "Singapore"
-      ],
-      "city_key": "singapore",
-      "department": "Permanent",
-      "description": "About the Opportunity A well-established quantitative investment firm is seeking an experienced Systematic Trader to join its trading desk. This is a hands-on role for a seasoned professional who thrives in a fast-paced, technology-driven environment and can operate with a high degree of independence. The successful candidate will bring around 4 years of relevant industry experience and a strong track record in a quant or systematic trading setting. What You Will Do Oversee Live Trading: Take responsibility for the ongoing health of live strategies - tracking positions, executions, system performance and market data integrity across multiple asset classes. Run the Desk Day-to-Day: Lead opening procedures, end-of-shift handovers and controlled rollouts; act as the go-to person for operational readiness. Handle Issues End-to-End: Independently diagnose and resolve trading irregularities; apply established procedures calmly and escalate only where genuinely required. Build Better Tools: Use Python and pandas to surface insights from trading data, close gaps in existing workflows and raise the bar on internal tooling and documentation. Uphold Controls: Maintain rigorous standards around execution discipline, regulatory compliance and broker interactions. What We Are Looking For Track Record: Around 4 years working within a quantitative or systematic trading environment in an operations, support or desk-facing capacity Markets Knowledge: Comfortable with equities and derivatives; solid grasp of order flow, position management, PnL attribution and trade lifecycle. Technical Ability: Proficient in Python and pandas — able to write clean, practical scripts for data manipulation, analysis and workflow automation. Exposure to command-line environments and databases is an advantage. Technical Assessment — Shortlisted candidates will be required to complete a practical Python/pandas test prior to proceeding to the interview stage. We regret to inform that only shortlisted candidates will be notified. Appreciate your understanding. EA: JAC Recruitment Pte. Ltd. EA Licence: 90C3026 EA Personnel: R1546253 EA Personnel Name: Pang Yew Ming Malcolm",
-      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Systematic_Trader.id25069235",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Systematic_Trader.id25069235",
-      "career_url": "https://www.efinancialcareers.com",
-      "source": "eFC",
-      "ats_slug": "efc",
-      "posted_at": "2026-12-28",
-      "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
-      "quant_score": 2,
-      "matched_keywords": [
-        "trader",
-        "systematic"
-      ],
-      "tags": [
-        "python",
         "equities"
       ]
     },
@@ -3536,7 +3605,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2024-10-03T20:16:05-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -3566,7 +3635,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2024-05-20T17:22:15-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "machine learning",
@@ -3597,7 +3666,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-06-04T12:40:37-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "researcher",
@@ -3629,7 +3698,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-03-29T22:04:50-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -3656,7 +3725,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-12-21T02:57:32-05:00",
       "updated_at": "2026-12-21T02:57:32-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -3683,7 +3752,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-09-09T06:45:09-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3715,7 +3784,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-09-09T06:44:12-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3744,7 +3813,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2024-01-25T22:13:18-05:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -3773,7 +3842,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2024-03-17T22:42:29-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -3802,7 +3871,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-08-31T23:23:22-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -3832,7 +3901,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-08-31T23:25:34-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -3862,7 +3931,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2022-08-11T23:38:05-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "trading",
@@ -3889,7 +3958,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "optimization",
@@ -3921,7 +3990,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-13T00:00:00Z",
       "updated_at": "2026-10-13T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -3954,8 +4023,8 @@
       "source": "eightfold",
       "ats_slug": "mlp.com",
       "posted_at": "2025-06-17T00:00:00Z",
-      "updated_at": "2026-12-15T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "updated_at": "2026-12-30T14:03:00Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -3983,7 +4052,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-07-21T00:00:00Z",
       "updated_at": "2026-07-24T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4017,7 +4086,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-06T00:00:00Z",
       "updated_at": "2026-11-06T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -4049,7 +4118,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-08-03T00:00:00Z",
       "updated_at": "2026-08-03T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -4079,7 +4148,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-03T00:00:00Z",
       "updated_at": "2026-11-03T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -4110,7 +4179,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-01-21T00:00:00Z",
       "updated_at": "2026-01-21T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4143,7 +4212,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-09-30T00:00:00Z",
       "updated_at": "2026-09-30T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -4175,7 +4244,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-11T00:00:00Z",
       "updated_at": "2026-11-11T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4208,7 +4277,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-01T00:00:00Z",
       "updated_at": "2026-10-01T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4241,7 +4310,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4271,7 +4340,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2025-05-18T00:00:00Z",
       "updated_at": "2025-05-18T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4303,7 +4372,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-02-05T00:00:00Z",
       "updated_at": "2026-02-05T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4334,7 +4403,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4364,7 +4433,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-04-23T00:00:00Z",
       "updated_at": "2026-04-23T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4394,7 +4463,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-13T00:00:00Z",
       "updated_at": "2026-11-13T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "developer",
@@ -4423,7 +4492,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-20T00:00:00Z",
       "updated_at": "2026-11-20T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "developer",
@@ -4457,7 +4526,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-09-25T00:00:00Z",
       "updated_at": "2026-09-25T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -4488,7 +4557,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-08-24T00:00:00Z",
       "updated_at": "2026-08-24T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "systematic",
@@ -4522,7 +4591,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-19T00:00:00Z",
       "updated_at": "2026-11-19T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "systematic",
@@ -4556,7 +4625,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-27",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4584,9 +4653,9 @@
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "developer",
@@ -4617,9 +4686,9 @@
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4648,9 +4717,9 @@
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4681,7 +4750,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-28",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "trading",
@@ -4710,7 +4779,7 @@
       "ats_slug": "point72",
       "posted_at": "2024-08-15T17:04:16-04:00",
       "updated_at": "2026-12-18T11:28:43-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4743,7 +4812,7 @@
       "ats_slug": "point72",
       "posted_at": "2024-08-15T17:08:20-04:00",
       "updated_at": "2026-12-18T11:28:45-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4777,7 +4846,7 @@
       "ats_slug": "point72",
       "posted_at": "2026-10-06T11:31:03-04:00",
       "updated_at": "2026-12-18T11:28:55-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4809,7 +4878,7 @@
       "ats_slug": "polymer-capital",
       "posted_at": "2026-11-26",
       "updated_at": "2026-11-26",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -4834,9 +4903,9 @@
       "career_url": "https://www.efinancialcareers.com",
       "source": "eFC",
       "ats_slug": "efc",
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4869,7 +4938,7 @@
       "ats_slug": "schonfeld",
       "posted_at": "2026-10-21T08:57:01-04:00",
       "updated_at": "2026-12-17T14:47:25-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -4900,7 +4969,7 @@
       "ats_slug": "schonfeld",
       "posted_at": "2025-04-03T11:35:23-04:00",
       "updated_at": "2026-12-17T14:47:25-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4934,7 +5003,7 @@
       "ats_slug": "schonfeld",
       "posted_at": "2026-02-17T18:24:50-05:00",
       "updated_at": "2026-12-17T14:47:25-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4968,7 +5037,7 @@
       "ats_slug": "schonfeld",
       "posted_at": "2026-01-06T14:07:00-05:00",
       "updated_at": "2026-12-17T14:47:25-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -4998,7 +5067,7 @@
       "ats_slug": "schonfeld",
       "posted_at": "2026-12-04T03:28:35-05:00",
       "updated_at": "2026-12-17T14:47:25-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "engineer",
@@ -5027,7 +5096,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5061,7 +5130,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-27",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5092,7 +5161,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-27",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -5124,7 +5193,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5155,7 +5224,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-06-14T07:48:32-04:00",
       "updated_at": "2026-11-30T11:48:08-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5190,7 +5259,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2019-04-03T14:34:19-04:00",
       "updated_at": "2026-10-28T07:52:14-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5221,7 +5290,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-06-21T03:20:55-04:00",
       "updated_at": "2026-10-28T10:56:58-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "kdb",
@@ -5254,7 +5323,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-06-14T07:39:21-04:00",
       "updated_at": "2026-10-28T10:56:58-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "developer",
@@ -5289,7 +5358,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-10-28T11:11:58-04:00",
       "updated_at": "2026-10-28T11:11:58-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5323,7 +5392,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-10-28T11:10:43-04:00",
       "updated_at": "2026-10-28T11:10:43-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5356,7 +5425,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-10-28T11:10:32-04:00",
       "updated_at": "2026-10-28T11:10:32-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5388,7 +5457,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2019-05-28T11:12:02-04:00",
       "updated_at": "2026-10-28T11:09:04-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quant",
@@ -5419,7 +5488,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2023-12-15T11:38:37-05:00",
       "updated_at": "2026-10-28T11:40:10-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "developer",
@@ -5450,7 +5519,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-05-28T11:32:51-04:00",
       "updated_at": "2026-10-28T11:39:59-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "developer",
@@ -5483,7 +5552,7 @@
       "ats_slug": "towerresearchcapital",
       "posted_at": "2026-03-12T22:01:57-04:00",
       "updated_at": "2026-09-29T23:31:53-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "machine learning",
@@ -5496,6 +5565,36 @@
         "machine learning",
         "linux",
         "fpga"
+      ]
+    },
+    {
+      "id": "eFC:efc:zCexEdhzvMPuhdVs",
+      "title": "First VP, Interest Rate Strategist, Group Treasury & Research",
+      "company": "United Overseas Bank",
+      "employer_type": "direct",
+      "location": "Singapore",
+      "locations": [
+        "Singapore"
+      ],
+      "city_key": "singapore",
+      "department": "Permanent",
+      "description": "Company: 1011 United Overseas Bank Ltd About UOB United Overseas Bank Limited (UOB) is a leading bank in ASEAN with a global network in Southeast Asia, Asia Pacific, Europe and North America. Operating through our head office in Singapore and banking subsidiaries in China, Indonesia, Malaysia, Thailand and Vietnam, we have a global network of about 430 branches and offices in 19 markets. At the heart of UOB is our culture, shaped by the UOB Way and anchored on our four values - Honourable, Enterprising, United and Committed. For more than 90 years, these values have guided how we do right by our customers, collaborate with one another and create long-term value for the communities we operate in. As One Bank, we are committed to helping our colleagues build sustainable careers grounded in purpose, supported by strong values, and enriched with meaningful opportunities to grow. Job Description The role of Interest Rate Strategist reports into the Head of Markets Strategy and is a team member of the UOB Group's Global Economics & Markets Research, working closely and complementing with the various Market Strategists and Macro Economists within the Research team. Key responsibilities for Modelling, Forecasting, Research and Analysis of Interest Rates Taking in central bank monetary policy outlook from the various Macro Economists, to craft forecasting models and produce regular point forecasts with clear views for key interest rate benchmarks that are important to UOB Group and our clients. In particular, these include key US interest rate benchmarks like SOFR, 10 Year US Treasuries yield, key SG interest rate benchmarks like SORA, 10Y SGS yield, key CH interest rate benchmarks like MLF, LPR etc and various key money market rates and government bond yield benchmarks across the Developed Markets (DM) space as well as across Asia and ASEAN. To write and produce various regular literature and reports on interest rate and yield outlook. These include the daily Markets Overview report, monthly FX and Rates Strategy report as well as the quarterly Global Outlook report etc. Beyond the regularly forecasting and analysis, to contribute to various ad hoc interest rate, yield curve related analysis and discussion whenever there are market moving events. A strong quantitative modelling background, with strong excel and strong Bloomberg skills is a must. Important Skills for Advisory, Communication and Presentation Equally important part of the job includes making presentation and engaging both internal stakeholders as well as external clients on various interest rate topics and queries. Specifically for external client engagement, these include strong support together with relationship managers and respective sales teams for key clients of UOB Group across the Wholesale Bank, Corporate Bank, Global Financial Institutional Bank, Global Markets etc. The role is a key \"ambassador\" for UOB on interest rate outlook and expertise and need to have a strong set of presentation and communication skills to speak at various client and industry events. Regular media engagements on TV and Print is required, particularly for key local media like CNA, Straits Times, Business Times, as well as key financial media like Bloomberg, Reuters and CNBC. Additional Understanding of Fixed Income Market and Credit Research Secondary understanding of regional Fixed Income markets as well as an ability to do bottoms up single securities Credit Research is a plus. These are needed to supplement the key priorities of Interest Rate modelling and forecasting. Job Requirements Candidate needs to have at least 3 to 5 years of working experience as an interest rate strategist or a similar job. A major in economics or quantitative finance is preferred. A strong quantitative modelling background, with strong excel and strong Bloomberg skills is a must. Additional Requirements CMFAS M5 - Rules & Regulations for Financial Advisory Services - Singapore, CMFAS M6A - Securities and Futures Product Knowledge - Singapore, CMFAS M6 - Securities Products and Analysis - Singapore Be a Part of the UOB Family UOB is an equal opportunity employer. UOB does not discriminate on the basis of a candidate's age, race, gender, color, religion, sexual orientation, physical or mental disability, or other non-merit factors. All employment decisions at UOB are based on business needs, job requirements and qualifications. If you require any assistance or accommodations to be made for the recruitment process, please inform us when you submit your online application. Apply now and make a Difference",
+      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-First_VP_Interest_Rate_Strategist_Group_Treasury__Research.id25095791",
+      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-First_VP_Interest_Rate_Strategist_Group_Treasury__Research.id25095791",
+      "career_url": "https://www.efinancialcareers.com",
+      "source": "eFC",
+      "ats_slug": "efc",
+      "posted_at": "2026-12-30",
+      "updated_at": "",
+      "fetched_at": "2026-12-30T14:32:54Z",
+      "quant_score": 2,
+      "matched_keywords": [
+        "research",
+        "strategist"
+      ],
+      "tags": [
+        "futures",
+        "fx"
       ]
     },
     {
@@ -5517,7 +5616,7 @@
       "ats_slug": "virtu",
       "posted_at": "2026-09-18T02:53:10-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "trading",
@@ -5549,7 +5648,7 @@
       "ats_slug": "virtu",
       "posted_at": "2022-02-01T06:06:33-05:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -5581,7 +5680,7 @@
       "ats_slug": "virtu",
       "posted_at": "2019-03-11T16:01:36-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -5613,7 +5712,7 @@
       "ats_slug": "virtu",
       "posted_at": "2024-01-16T22:52:57-05:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "trading",
@@ -5621,37 +5720,6 @@
       ],
       "tags": [
         "rust"
-      ]
-    },
-    {
-      "id": "eFC:efc:w5IYDwlUq1290Rn5",
-      "title": "Production Support Engineer – Electronic Trading - Singapore",
-      "company": "Westbury Partners",
-      "employer_type": "agency",
-      "location": "Singapore",
-      "locations": [
-        "Singapore"
-      ],
-      "city_key": "singapore",
-      "department": "Permanent",
-      "description": "A leading global quantitative trading firm is adding a Production Support Engineer to its Singapore team. You'll own the day-to-day health of the systems that route orders and deliver market data across major exchanges and asset classes, acting as the technical link between trading desks, engineering and the outside world. What you'll do Keep order management and market data platforms running smoothly across a wide range of global venues Partner with traders, risk, compliance and business teams to understand their needs and get the right setup in production Handle first- and second-line support, from triage through to root-cause fixes Help shape monitoring and support tooling so systems become more reliable and self-healing Work alongside core engineering on design and development Track and report on system health, and act as the main technical contact for brokers and exchanges Share after-hours cover on a rotating basis What you'll bring 3+ years in a technical role within financial services or trading Strong scripting in Python, plus Bash, Shell or Perl Deep Linux knowledge: kernel, scheduling and performance tuning Solid networking fundamentals: TCP/IP, routing, VLANs, multicast Working knowledge of SQL and MongoDB A calm, structured approach to troubleshooting under pressure, and clear communication This is a great fit if you like being close to live trading and want a role where your fixes matter in real time.",
-      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Production_Support_Engineer_%E2%80%93_Electronic_Trading_-_Singapore.id25073906",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Production_Support_Engineer_%E2%80%93_Electronic_Trading_-_Singapore.id25073906",
-      "career_url": "https://www.efinancialcareers.com",
-      "source": "eFC",
-      "ats_slug": "efc",
-      "posted_at": "2026-12-29",
-      "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
-      "quant_score": 2,
-      "matched_keywords": [
-        "trading",
-        "engineer"
-      ],
-      "tags": [
-        "python",
-        "sql",
-        "linux"
       ]
     },
     {
@@ -5673,7 +5741,7 @@
       "ats_slug": "winton",
       "posted_at": "2026-11-30T06:49:22-05:00",
       "updated_at": "2026-11-30T06:49:22-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -5704,7 +5772,7 @@
       "ats_slug": "worldquant",
       "posted_at": "2023-07-17T10:37:41-04:00",
       "updated_at": "2026-05-04T13:20:10-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "quantitative",
@@ -5738,7 +5806,7 @@
       "ats_slug": "worldquant",
       "posted_at": "2026-09-10T22:12:01-04:00",
       "updated_at": "2026-09-10T22:12:01-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "trader",
@@ -5771,7 +5839,7 @@
       "ats_slug": "worldquant",
       "posted_at": "2026-07-02T21:41:20-04:00",
       "updated_at": "2026-09-15T03:43:40-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -5802,7 +5870,7 @@
       "ats_slug": "xtxmarketstechnologies",
       "posted_at": "2026-08-19T06:20:58-04:00",
       "updated_at": "2026-10-13T07:04:37-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 2,
       "matched_keywords": [
         "software engineer",
@@ -5836,7 +5904,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-28",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -5865,7 +5933,7 @@
       "ats_slug": "akunacapital",
       "posted_at": "2026-11-12T23:35:26-05:00",
       "updated_at": "2026-11-19T12:33:58-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -5894,7 +5962,7 @@
       "ats_slug": "akunacapital",
       "posted_at": "2025-02-14T01:17:57-05:00",
       "updated_at": "2026-12-09T17:55:14-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -5926,7 +5994,7 @@
       "ats_slug": "akunacapital",
       "posted_at": "2026-09-01T21:05:47-04:00",
       "updated_at": "2026-12-07T20:05:07-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -5957,13 +6025,45 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-15",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
       ],
       "tags": [
         "python"
+      ]
+    },
+    {
+      "id": "eFC:efc:ZB2mcyZyGjv4axNH",
+      "title": "Multi-Asset Arbitrage Technology Engineer",
+      "company": "Balyasny Asset Management LP",
+      "employer_type": "direct",
+      "location": "Singapore",
+      "locations": [
+        "Singapore"
+      ],
+      "city_key": "singapore",
+      "department": "Permanent",
+      "description": "ROLE OVERVIEW: BAM is seeking a Developer with expertise in building, supporting and integrating globally accessible quant trading infrastructure. The candidate will work with quantitative researchers and portfolio managers to gather requirements and develop tools. The role entails full lifecycle development including requirements definition, architecture, implementation, testing, and release. The successful candidate will have a minimum of 5+ years' experience at a financial services organization or a formal enterprise-level development environment, with a strong technical background and in-depth knowledge of quantitative trading systems including high frequency strategies, market data and execution. This person will need to be an effective communicator with the ability to work independently and collaboratively across teams. Key responsibilities include: Develop and maintain our in-house Equity Vol systematic trading platform and infrastructure Work closely with business users and platform developers to deliver software solutions Design a robust process for scheduling and monitoring resources across the platform that integrates with existing proprietary applications Partner with other teams within BAM to define and employ best practices for streamlining technology, integration, API development and releases Balance feasibility, stability, scalability, and time-to-market while delivering solutions Work with minimum supervision and exercise sound judgment Collaborate with team members to enhance a shared toolset Help identify and automate manual processes QUALIFICATIONS & REQUIREMENTS: Bachelor's Degree in Computer Science or a closely related field 5+ years of professional software development experience at a financial services organization or a formal enterprise-level development environment Experience in relational databases and experience writing production queries against one or more SQL engines such as PostgreSQL, Snowflake or Click House Experience working with real-time market data; historical time-series data is an advantage Proficient in Python and/or Rust; C++ is a plus Experience with React, CSS, AWS, Redis, Kubernetes, Kafka, and low latency middleware is a plus 5+ years of experience working in Agile Development / SCRUM methodologies 5+ years of experience with basic DevOps techniques, including CI/CD and infrastructure-as-code High degree of accuracy and attention to detail Ability to troubleshoot and logically assess problems and determine solutions Ability to represent ideas, requirements, and problems in clear and concise documents",
+      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Multi-Asset_Arbitrage_Technology_Engineer.id25125217",
+      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-Multi-Asset_Arbitrage_Technology_Engineer.id25125217",
+      "career_url": "https://www.efinancialcareers.com",
+      "source": "eFC",
+      "ats_slug": "efc",
+      "posted_at": "2026-12-30",
+      "updated_at": "",
+      "fetched_at": "2026-12-30T14:32:54Z",
+      "quant_score": 1,
+      "matched_keywords": [
+        "engineer"
+      ],
+      "tags": [
+        "python",
+        "c++",
+        "rust",
+        "sql",
+        "low latency"
       ]
     },
     {
@@ -5985,7 +6085,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -6011,7 +6111,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -6037,7 +6137,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-26",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -6069,7 +6169,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-28",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "research"
@@ -6095,7 +6195,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-05-13T10:34:36-04:00",
       "updated_at": "2026-10-20T00:16:50-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "research"
@@ -6127,7 +6227,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-06-24T10:52:29-04:00",
       "updated_at": "2026-08-07T10:53:31-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -6157,7 +6257,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2023-04-19T12:38:01-04:00",
       "updated_at": "2026-08-05T11:14:34-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -6188,7 +6288,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-09-17T10:20:30-04:00",
       "updated_at": "2026-10-20T00:17:27-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -6217,7 +6317,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-08-13T10:58:59-04:00",
       "updated_at": "2026-08-13T10:58:59-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -6246,7 +6346,7 @@
       "ats_slug": "dvtrading",
       "posted_at": "2026-05-07T15:31:01-04:00",
       "updated_at": "2026-10-20T00:13:57-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -6279,7 +6379,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2026-04-28T11:18:33-04:00",
       "updated_at": "2026-10-13T10:20:29-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -6309,7 +6409,7 @@
       "ats_slug": "flowtraders",
       "posted_at": "2026-07-27T05:42:39-04:00",
       "updated_at": "2026-11-25T02:20:24-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6337,7 +6437,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -6345,35 +6445,6 @@
       "tags": [
         "python",
         "sql"
-      ]
-    },
-    {
-      "id": "eFC:efc:pjKVksz8xNwQMC5S",
-      "title": "AVP/VP, External Managers, Macro/Fixed Income - Portfolio Manager",
-      "company": "GIC Private Limited",
-      "employer_type": "direct",
-      "location": "Singapore",
-      "locations": [
-        "Singapore"
-      ],
-      "city_key": "singapore",
-      "department": "Permanent",
-      "description": "GIC is one of the world's largest sovereign wealth funds. With over 2,000 employees across 11 locations around the world, we invest in more than 40 countries globally across asset classes and businesses. Working at GIC gives you exposure to an extraordinary network of the world's industry leaders. As a leading global long-term investor, we Work at the Point of Impact for Singapore's financial future, and the communities we invest in worldwide. External Managers Department The External Managers Department seeks to identify and develop relationships with best-in-class global investment managers to benefit GIC at large, while capturing investment opportunities to outperform our benchmarks. We are looking for an experienced candidate to join our Global Markets team as a Portfolio Manager, focusing on Discretionary Global Macro. We are open to hiring at Associate, AVP or VP level, the mandate is the same, but the scope of ownership differs. The role is based in Singapore. What impact can you make in this role? You will help build and run a portfolio of discretionary global macro exposures, forming views, sizing positions, structuring mandates, and owning the outcome. Every member of the team is accountable for the risk they take and the returns it produces. You will see the full global macro landscape, with direct senior-level dialogue with the most sought-after macro managers globally. You will also gain exposure across multi-asset, fixed income, multi-strategy, platforms, and fund-of-funds; your commercial range compounds rather than narrows. What will you do in this role? Form independent macro views and translate them into portfolio positioning, manager selection, sizing, and risk allocation across the book Lead the thinking on correlation, factor exposure, capacity, liquidity and drawdown management at the portfolio level, and push for innovation in how the portfolio is built Originate opportunities, run qualitative and quantitative diligence end-to-end, and build the commercial case for investment Design and negotiate bespoke mandates, fee structures, liquidity terms, risk parameters and co-investment or platform structures; shaping how the exposure is expressed, not just whether to buy it Continuously re-underwrite the thesis, act decisively when it breaks, and make timely add, trim, or exit recommendations Take your recommendations to the Investment Committee and defend them Surface differentiated insight to the team and to GIC at large What qualifications or skills should you possess in this role? While prior fund allocation experience is preferred, we are open to candidates who have the following market experience, including: Portfolio manager, sub-PM, or analyst supporting a discretionary Macro portfolio Rates, FX, or cross-asset Fixed Income trader or Macro strategist on the sell side We are looking for: Commercial instinct: you think in terms of expected return, risk taken and capital at stake, not just analysis quality Conviction under uncertainty; you form independent views, articulate them crisply in writing and in the room, and hold or revise them for the right reasons Quantitative fluency: strong financial modelling applied to real portfolio problems Credibility with sophisticated counterparties; you can hold a substantive conversation with senior investment leaders at the world's leading managers Collaborative ambition; comfortable building relationships internally and externally, and a strong team player in a small, high-trust team Work at the Point of Impact We need to be forward-looking to attract the right people to help us become the Leading Global Long-term Investor. Join our ambitious, agile, and diverse teams - be empowered to push boundaries and pursue innovative ideas, share your views, and be heard. Be anchored on our PRIME Values: Prudence, Respect, Integrity, Merit and Excellence, which guides us in how we make our day-to-day decisions. We strive to inspire. To make an impact. Flexibility at GIC At GIC, our offices are vibrant hubs for ideation, professional growth, and interpersonal connection. At the same time, we believe that flexibility allows us to do our best work and be our best selves. Thus, our teams come into the office four days per week to harness the benefits of in-person collaboration, but have the flexibility to choose which days they work from home and adjust this arrangement as situational needs arise. GIC is an equal opportunity employer GIC is an equal opportunity employer, and we value diversity. We do not discriminate based on race, religion, color, national origin, sex, gender, gender expression, sexual orientation, age, marital status, veteran status, or disability status. We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment. Please email grphrodtaops@gic.com.sg at any point of the application or interview process if adjustments need to be made due to a disability. Learn More Learn more about our External Managers Department here: https://gic.careers/group/external-managers-department/",
-      "url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-AVPVP_External_Managers_MacroFixed_Income_-_Portfolio_Manager.id25102134",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Singapore-Singapore-AVPVP_External_Managers_MacroFixed_Income_-_Portfolio_Manager.id25102134",
-      "career_url": "https://www.efinancialcareers.com",
-      "source": "eFC",
-      "ats_slug": "efc",
-      "posted_at": "2026-12-28",
-      "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
-      "quant_score": 1,
-      "matched_keywords": [
-        "portfolio manager"
-      ],
-      "tags": [
-        "rust",
-        "fx"
       ]
     },
     {
@@ -6395,7 +6466,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-12-29",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -6423,7 +6494,7 @@
       "ats_slug": "imc",
       "posted_at": "2026-02-18T21:44:36-05:00",
       "updated_at": "2026-12-15T02:58:24-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "researcher"
@@ -6455,7 +6526,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2023-04-07T04:28:17-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6484,7 +6555,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2022-08-02T04:20:47-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6513,7 +6584,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-12-04T01:13:44-05:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "strategist"
@@ -6541,7 +6612,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2025-09-11T23:56:59-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6567,7 +6638,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2025-09-11T23:57:49-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6593,7 +6664,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2025-06-18T00:18:07-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6622,7 +6693,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-05-19T06:09:40-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -6648,7 +6719,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2021-11-16T23:09:54-05:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6676,7 +6747,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-07-22T06:32:31-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6704,7 +6775,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-10-18T22:10:09-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6732,7 +6803,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2026-10-06T23:58:26-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "derivatives"
@@ -6760,7 +6831,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2022-01-10T02:56:14-05:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6786,7 +6857,7 @@
       "ats_slug": "janestreet",
       "posted_at": "2022-01-10T02:56:37-05:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6812,43 +6883,13 @@
       "ats_slug": "janestreet",
       "posted_at": "2025-06-23T05:19:52-04:00",
       "updated_at": "2026-12-08T15:02:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
       ],
       "tags": [
         "python"
-      ]
-    },
-    {
-      "id": "eFC:efc:SQTopcE1c1pVMMVv",
-      "title": "Trading Production Support - Hedge Fund",
-      "company": "Meliora",
-      "employer_type": "direct",
-      "location": "Hong Kong",
-      "locations": [
-        "Hong Kong"
-      ],
-      "city_key": "hong_kong",
-      "department": "Permanent",
-      "description": "We are partnering with an international hedge fund in Hong Kong as they rapidly scale their local tech team. This is a rare opportunity to join as a founding tech member, offering high autonomy and an entrepreneurial journey. If you're looking to explore/build up emerging technologies - eg. leveraging AI automation to improve support efficiency - this is the place to go! What You’ll Do Live Environment Ownership: Provide mission-critical L1/L2/L3 support for trading systems, execution management systems, and live risk engines Proactive SRE Culture: Drive the evolution from reactive support to proactive reliability engineering. Design, build, and maintain automated tools to eliminate manual toil and optimize system uptime. Rapid Incident Response: Take immediate ownership of production bottlenecks, order routing anomalies, or market data drops during trading hours, minimizing financial risk under high-pressure scenarios. Trader & Quant Partnership: Act as the primary technical point of contact for Portfolio Managers and Quantitative Researchers, delivering rapid solutions to execution or data queries. Infrastructure Evolution: Collaborate with infrastructure and development teams to deploy seamless system upgrades, capacity expansions, and low-latency network optimizations. What We’re Looking For Experience: 5+ years of production support or SRE experience within a Buy-side firm (Hedge Fund, Prop Trading) or Investment Bank front-office team. Technical Rigor: Advanced proficiency in Linux/Unix environments (system internals, network performance tuning, and deep log diagnostics). Scripting capabilities in Python and Bash Solid database skills with the ability to query, analyze, and optimize complex SQL data structures Interested parties please reach out to cody.ko@meliora.group for more information, with your CV attached please.",
-      "url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Trading_Production_Support_-_Hedge_Fund.id24951318",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-Trading_Production_Support_-_Hedge_Fund.id24951318",
-      "career_url": "https://www.efinancialcareers.com",
-      "source": "eFC",
-      "ats_slug": "efc",
-      "posted_at": "2026-12-28",
-      "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
-      "quant_score": 1,
-      "matched_keywords": [
-        "trading"
-      ],
-      "tags": [
-        "python",
-        "sql",
-        "linux"
       ]
     },
     {
@@ -6870,7 +6911,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-08-13T00:00:00Z",
       "updated_at": "2026-08-13T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "data scientist"
@@ -6902,7 +6943,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-08-20T00:00:00Z",
       "updated_at": "2026-08-20T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -6930,7 +6971,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-12-03T00:00:00Z",
       "updated_at": "2026-12-03T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineering"
@@ -6957,7 +6998,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2025-05-21T00:00:00Z",
       "updated_at": "2025-05-21T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -6985,7 +7026,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-01T00:00:00Z",
       "updated_at": "2026-10-01T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "data scientist"
@@ -7018,7 +7059,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-03T00:00:00Z",
       "updated_at": "2026-11-03T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7044,7 +7085,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-12-02T00:00:00Z",
       "updated_at": "2026-12-02T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7070,7 +7111,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-05-28T00:00:00Z",
       "updated_at": "2026-05-28T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "research"
@@ -7096,7 +7137,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-01T00:00:00Z",
       "updated_at": "2026-10-01T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -7127,7 +7168,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-09T00:00:00Z",
       "updated_at": "2026-10-09T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -7160,7 +7201,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2021-10-07T00:00:00Z",
       "updated_at": "2021-10-07T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -7186,7 +7227,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-20T00:00:00Z",
       "updated_at": "2026-10-20T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7215,7 +7256,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-05-20T00:00:00Z",
       "updated_at": "2026-05-20T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -7246,7 +7287,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-23T00:00:00Z",
       "updated_at": "2026-11-23T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7274,7 +7315,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-07-21T00:00:00Z",
       "updated_at": "2026-07-21T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7306,7 +7347,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-27T00:00:00Z",
       "updated_at": "2026-11-27T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7338,7 +7379,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-07T00:00:00Z",
       "updated_at": "2026-10-07T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "systematic"
@@ -7369,7 +7410,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-10-13T00:00:00Z",
       "updated_at": "2026-10-13T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7395,7 +7436,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-12-18T00:00:00Z",
       "updated_at": "2026-12-18T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7421,7 +7462,7 @@
       "ats_slug": "mlp.com",
       "posted_at": "2026-11-23T00:00:00Z",
       "updated_at": "2026-11-23T00:00:00Z",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -7450,7 +7491,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-11-28",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -7478,7 +7519,7 @@
       "ats_slug": "point72",
       "posted_at": "2026-05-12T10:30:05-04:00",
       "updated_at": "2026-12-18T11:28:51-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "researcher"
@@ -7506,7 +7547,7 @@
       "ats_slug": "point72",
       "posted_at": "2023-11-20T13:23:03-05:00",
       "updated_at": "2026-12-18T11:28:44-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "data scientist"
@@ -7539,7 +7580,7 @@
       "ats_slug": "point72",
       "posted_at": "2024-08-15T16:56:42-04:00",
       "updated_at": "2026-12-18T11:28:43-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -7570,7 +7611,7 @@
       "ats_slug": "point72",
       "posted_at": "2024-08-15T17:00:07-04:00",
       "updated_at": "2026-12-18T11:28:44-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -7601,7 +7642,7 @@
       "ats_slug": "point72",
       "posted_at": "2023-12-15T09:26:33-05:00",
       "updated_at": "2026-12-18T11:28:44-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "data scientist"
@@ -7634,7 +7675,7 @@
       "ats_slug": "point72",
       "posted_at": "2026-09-22T02:04:46-04:00",
       "updated_at": "2026-12-18T11:28:54-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -7664,7 +7705,7 @@
       "ats_slug": "point72",
       "posted_at": "2026-11-22T20:53:47-05:00",
       "updated_at": "2026-12-18T11:28:58-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "researcher"
@@ -7692,7 +7733,7 @@
       "ats_slug": "point72",
       "posted_at": "2026-11-17T04:37:35-05:00",
       "updated_at": "2026-12-18T11:28:58-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -7720,7 +7761,7 @@
       "ats_slug": "point72",
       "posted_at": "2026-01-14T13:29:51-05:00",
       "updated_at": "2026-12-18T11:28:49-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "research"
@@ -7749,7 +7790,7 @@
       "ats_slug": "polymer-capital",
       "posted_at": "2026-06-23",
       "updated_at": "2026-06-23",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -7775,7 +7816,7 @@
       "ats_slug": "polymer-capital",
       "posted_at": "2026-08-05",
       "updated_at": "2026-08-05",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -7801,7 +7842,7 @@
       "ats_slug": "polymer-capital",
       "posted_at": "2026-06-23",
       "updated_at": "2026-06-23",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -7827,7 +7868,7 @@
       "ats_slug": "polymer-capital",
       "posted_at": "2026-06-23",
       "updated_at": "2026-06-23",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -7853,7 +7894,7 @@
       "ats_slug": "schonfeld",
       "posted_at": "2026-09-21T08:06:00-04:00",
       "updated_at": "2026-12-17T14:47:25-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -7863,25 +7904,26 @@
       ]
     },
     {
-      "id": "greenhouse:schonfeld:8119484",
+      "id": "greenhouse:schonfeld:8522188",
       "title": "Strategist",
       "company": "Schonfeld Strategic Advisors",
       "employer_type": "direct",
-      "location": "Hong Kong",
+      "location": "Hong Kong, Singapore",
       "locations": [
-        "Hong Kong"
+        "Hong Kong",
+        "Singapore"
       ],
-      "city_key": "hong_kong",
+      "city_key": "hong_kong|singapore",
       "department": "Emerging Markets & D1 Quant Team",
       "description": "The Role\n\nWe are seeking a highly qualified and talented Quantitative Strategist to support the Emerging-markets & delta-1 trading teams. You will work as part of a centralized Strategist team, working on vanilla and exotic product modelling, parameter marking and risk representation across geographies and markets.\n\nWhat you’ll do\n\nAs a Strategist, you will support portfolio managers and traders in developing and maintaining a centralized library for valuation and risk calculations. You will be helping with:\n\n• Equity product modelling and risk representation\n\n• Dividend, funding and rates parameter modelling and calibration\n\n• Portfolio Manager led pricing and analytics problems\n\n• Strategy design and back-testing analytics\n\n• Risk engine and platform development\n\nWhat you’ll bring\n\nWhat you need:\n\n• Strong Python skills\n\n• Experience developing equity derivative models in enterprise settings\n\n• Experience in risk platform design and build\n\n• Experience working with PM, quant and research functions\n\n• Experience with Delta-1 equity business preferred\n\n• Excellent communication skills, both written and verbal\n\n• Strong ownership experience and a track record of delivering results\n\nWho we are\n\nSchonfeld is a global multi-manager hedge fund that strives to deliver industry-leading risk-adjusted returns for our investors. We leverage both internal and external portfolio manager teams around the world, seeking to capitalize on inefficiencies and opportunities within the markets. We draw from decades of experience and a significant investment in proprietary technology, infrastructure and risk analytics to invest across four main strategies: Quant, Tactical, Fundamental Equity and Discretionary Macro & Fixed Income.\n\nOur Culture\n\nAt Schonfeld, we’ll invest in you. Attracting and retaining top talent is at the heart of what we do, because we believe that exceptional outcomes begin with exceptional people. We foster a culture where talent is empowered to continually learn, innovate and pursue ambitious goals. We are teamwork-oriented, collaborative and encourage ideas—at all levels—to be shared. As an organization committed to investing in our people, we provide learning and educational offerings and opportunities to make an impact. We encourage community through internal networks, external partnerships and service initiatives that promote inclusion and purpose beyond the firm’s walls.\n\n#LI-LC1",
-      "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8119484",
-      "apply_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8119484",
+      "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8522188",
+      "apply_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8522188",
       "career_url": "https://www.schonfeld.com/careers/",
       "source": "greenhouse",
       "ats_slug": "schonfeld",
-      "posted_at": "2026-08-18T17:22:57-04:00",
-      "updated_at": "2026-12-17T14:47:25-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "posted_at": "2026-12-30T09:11:54-05:00",
+      "updated_at": "2026-12-30T09:11:54-05:00",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "strategist"
@@ -7910,7 +7952,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2020-12-21T04:26:42-05:00",
       "updated_at": "2026-10-28T07:49:11-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -7943,7 +7985,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-06-14T12:28:24-04:00",
       "updated_at": "2026-11-30T11:46:02-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -7977,7 +8019,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-08-08T06:24:12-04:00",
       "updated_at": "2026-10-28T10:58:27-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8006,7 +8048,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-06-21T03:20:50-04:00",
       "updated_at": "2026-10-28T10:56:58-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8038,7 +8080,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-06-21T03:20:53-04:00",
       "updated_at": "2026-10-28T10:56:58-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8066,7 +8108,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-07-23T16:34:49-04:00",
       "updated_at": "2026-10-28T10:59:25-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "sre"
@@ -8099,7 +8141,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2023-04-18T14:27:42-04:00",
       "updated_at": "2026-10-28T11:13:08-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -8128,7 +8170,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2025-12-17T05:20:00-05:00",
       "updated_at": "2026-10-28T11:28:15-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -8156,7 +8198,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2025-06-25T00:16:04-04:00",
       "updated_at": "2026-10-28T11:08:54-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -8186,7 +8228,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2020-11-30T07:49:23-05:00",
       "updated_at": "2026-10-28T11:41:21-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8218,7 +8260,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-07-28T16:06:10-04:00",
       "updated_at": "2026-10-28T11:41:10-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8250,7 +8292,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2022-06-23T13:53:42-04:00",
       "updated_at": "2026-10-28T11:40:59-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8281,7 +8323,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-07-28T15:28:05-04:00",
       "updated_at": "2026-10-28T11:41:10-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8311,7 +8353,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-07-23T01:02:19-04:00",
       "updated_at": "2026-10-28T11:39:47-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8341,7 +8383,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2023-09-25T09:26:38-04:00",
       "updated_at": "2026-10-28T11:39:08-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8372,7 +8414,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-09-30T07:39:34-04:00",
       "updated_at": "2026-10-28T11:38:07-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8404,7 +8446,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2023-05-02T09:17:00-04:00",
       "updated_at": "2026-10-28T11:40:23-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8435,7 +8477,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2020-08-17T09:41:38-04:00",
       "updated_at": "2026-10-28T11:35:39-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8466,7 +8508,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-12-04T04:16:11-05:00",
       "updated_at": "2026-10-28T11:35:19-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8496,7 +8538,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-04-20T09:24:32-04:00",
       "updated_at": "2026-10-28T11:34:27-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8525,7 +8567,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2024-08-08T06:25:03-04:00",
       "updated_at": "2026-10-28T10:58:27-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8558,7 +8600,7 @@
       "ats_slug": "squarepointcapital",
       "posted_at": "2026-05-05T04:11:44-04:00",
       "updated_at": "2026-10-28T11:34:17-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8587,7 +8629,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-11-09",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quantitative"
@@ -8597,36 +8639,6 @@
         "c++",
         "options",
         "equities"
-      ]
-    },
-    {
-      "id": "eFC:efc:ah77QWLN2jECR2g1",
-      "title": "C++ Developer (Exchange connectivity)",
-      "company": "Tribus",
-      "employer_type": "agency",
-      "location": "Hong Kong",
-      "locations": [
-        "Hong Kong"
-      ],
-      "city_key": "hong_kong",
-      "department": "Permanent",
-      "description": "Why Join Us? We’re partnered with a global quantitative trading firm expanding its high-performance market data engineering capability across APAC. You’ll work on the systems responsible for receiving and processing huge volumes of real-time exchange data used by trading and quantitative teams. This is a highly technical C++ role focused on performance, scalability, and latency, with direct exposure to exchange connectivity and high-frequency trading systems. You’ll collaborate closely with quantitative researchers, infrastructure engineers, and trading technology teams to build systems where speed and reliability directly impact trading performance. What You’ll Work On Low-latency market data and exchange connectivity systems High-performance C++ applications processing real-time exchange data Performance optimisation, profiling, and latency reduction Multi-threaded and network-intensive applications Scalable systems supporting high-frequency trading strategies Exchange feeds and market data infrastructure Collaboration with quantitative research, infrastructure, and trading technology teams End-to-end development from design through testing and production deployment Required Skills 5+ years experience developing high-performance applications in C++ Strong C++ development experience on Linux Strong knowledge of multi-threading, sockets, IPC, STL, Boost, and generic programming Experience with profiling, performance tuning, and latency optimisation Strong understanding of object-oriented design and software engineering principles Python programming experience Experience across the full software development lifecycle Strong problem-solving skills and attention to detail Nice to Have Experience with market data systems Exchange connectivity experience Knowledge of financial products and electronic trading Experience building low-latency or high-frequency systems Previous experience within quantitative trading, HFT, or other performance-critical environments Compensation Highly competitive base salary plus performance-based bonus Comprehensive benefits package and additional employee benefits Apply Apply with your resume to learn more about this opportunity.",
-      "url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-C_Developer_Exchange_connectivity.id25110362",
-      "apply_url": "https://www.efinancialcareers.com/jobs-Hong_Kong-Hong_Kong-C_Developer_Exchange_connectivity.id25110362",
-      "career_url": "https://www.efinancialcareers.com",
-      "source": "eFC",
-      "ats_slug": "efc",
-      "posted_at": "2026-12-23",
-      "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
-      "quant_score": 1,
-      "matched_keywords": [
-        "developer"
-      ],
-      "tags": [
-        "python",
-        "c++",
-        "linux"
       ]
     },
     {
@@ -8648,7 +8660,7 @@
       "ats_slug": "efc",
       "posted_at": "2026-11-30",
       "updated_at": "",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "quant"
@@ -8681,7 +8693,7 @@
       "ats_slug": "virtu",
       "posted_at": "2020-03-12T01:23:13-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "developer"
@@ -8711,7 +8723,7 @@
       "ats_slug": "virtu",
       "posted_at": "2020-10-22T05:49:06-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8741,7 +8753,7 @@
       "ats_slug": "virtu",
       "posted_at": "2026-05-04T04:49:26-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -8770,7 +8782,7 @@
       "ats_slug": "virtu",
       "posted_at": "2021-07-29T13:14:20-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trader"
@@ -8800,7 +8812,7 @@
       "ats_slug": "virtu",
       "posted_at": "2021-07-15T20:55:20-04:00",
       "updated_at": "2026-12-01T17:34:42-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
@@ -8830,7 +8842,7 @@
       "ats_slug": "worldquant",
       "posted_at": "2023-05-08T10:36:28-04:00",
       "updated_at": "2026-05-04T13:20:10-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -8864,7 +8876,7 @@
       "ats_slug": "worldquant",
       "posted_at": "2023-05-11T14:21:04-04:00",
       "updated_at": "2026-05-04T13:20:10-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "portfolio manager"
@@ -8896,7 +8908,7 @@
       "ats_slug": "worldquant",
       "posted_at": "2026-03-19T09:20:16-04:00",
       "updated_at": "2026-11-30T10:49:25-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineering"
@@ -8926,7 +8938,7 @@
       "ats_slug": "xtxmarketstechnologies",
       "posted_at": "2026-03-09T12:32:38-04:00",
       "updated_at": "2026-06-23T09:35:44-04:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "engineer"
@@ -8957,7 +8969,7 @@
       "ats_slug": "xtxmarketstechnologies",
       "posted_at": "2026-07-22T04:51:54-04:00",
       "updated_at": "2026-11-17T05:38:37-05:00",
-      "fetched_at": "2026-12-30T06:46:22Z",
+      "fetched_at": "2026-12-30T14:32:54Z",
       "quant_score": 1,
       "matched_keywords": [
         "trading"
